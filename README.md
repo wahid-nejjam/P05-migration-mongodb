@@ -136,3 +136,91 @@ Résultat vérifié le 20/11/2026 :
 Le nom de collection change à chaque nouveau réimport.
 Les mots de passe sont demandés à l'exécution et ne sont pas écrits
 dans les scripts.
+
+## Initialisation des comptes sur une instance neuve
+
+La configuration compose.init-test.yml permet de tester la création
+automatique des comptes sans utiliser le volume de l'instance principale.
+
+- Projet Compose : migration-nosql-init-test.
+- Port accessible depuis Windows : 127.0.0.1:27020.
+- Volume distinct : mongodb_init_data.
+- Script : mongo-init/01-users.js.
+
+Variables d'environnement requises au lancement :
+
+| Variable | Compte |
+| --- | --- |
+| MONGODB_ADMIN_PASSWORD | admin_projet5 |
+| MONGODB_PASSWORD | migration_app |
+| MONGODB_READ_PASSWORD | lecture_app |
+
+Les mots de passe sont fournis à l'exécution, sans être enregistrés
+dans les fichiers du dépôt.
+
+Sur un volume vide, l'image MongoDB crée admin_projet5 dans admin.
+Le script d'initialisation crée ensuite migration_app avec readWrite
+et lecture_app avec read dans migration_nosql.
+
+L'initialisation ne se rejoue pas sur un volume déjà initialisé.
+Changer les variables ne modifie pas les mots de passe des comptes existants.
+
+### Résultats vérifiés le 20/11/2026
+
+- Connexion administrateur réussie.
+- Présence des deux comptes applicatifs et de leurs rôles confirmée.
+- Connexion et lecture avec lecture_app réussies : 0 document.
+- Écriture avec lecture_app refusée : Unauthorized.
+- Requête de mise à jour avec migration_app autorisée :
+  acknowledged=true, matchedCount=0, modifiedCount=0, upsertedCount=0.
+
+Le test n'a ajouté ni modifié de document.
+La migration complète du CSV sur cette instance neuve reste à tester.
+
+### Commande de démarrage sous PowerShell
+
+Docker Desktop doit être démarré. Depuis le dossier du projet,
+exécuter le bloc suivant dans PowerShell :
+
+```powershell
+try {
+    $comptesTest = @{
+        MONGODB_ADMIN_PASSWORD = "admin_projet5"
+        MONGODB_PASSWORD = "migration_app"
+        MONGODB_READ_PASSWORD = "lecture_app"
+    }
+
+    foreach ($variableTest in $comptesTest.Keys) {
+        $secretTest = Read-Host "Mot de passe de $($comptesTest[$variableTest])" -AsSecureString
+        $valeurTest = [System.Net.NetworkCredential]::new("", $secretTest).Password
+        Set-Item -Path "Env:$variableTest" -Value $valeurTest
+    }
+
+    docker compose -f compose.init-test.yml config --quiet
+    if ($LASTEXITCODE -ne 0) {
+        throw "Configuration de test invalide"
+    }
+
+    docker compose -f compose.init-test.yml up -d
+    if ($LASTEXITCODE -ne 0) {
+        throw "Demarrage du test echoue"
+    }
+}
+finally {
+    Remove-Item Env:MONGODB_ADMIN_PASSWORD -ErrorAction SilentlyContinue
+    Remove-Item Env:MONGODB_PASSWORD -ErrorAction SilentlyContinue
+    Remove-Item Env:MONGODB_READ_PASSWORD -ErrorAction SilentlyContinue
+    Remove-Variable secretTest, valeurTest -ErrorAction SilentlyContinue
+}
+```
+
+Le retour de up -d confirme le lancement du conteneur,
+pas la fin de l'initialisation. Consulter ensuite les logs :
+
+```powershell
+docker logs --tail 100 migration-nosql-init-test-mongodb-1
+```
+
+Les variables sont retirées de la session PowerShell après le lancement.
+Elles restent accessibles dans la configuration du conteneur aux personnes
+disposant des droits Docker.
