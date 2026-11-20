@@ -45,9 +45,10 @@ Aucun mot de passe ne doit être enregistré dans le dépôt.
 
 La migration et les contrôles décrits ci-dessus ont été exécutés.
 
-La procédure d'installation, l'initialisation des comptes et les
-instructions d'exécution restent à documenter. Les scripts d'export
-et de réimport doivent encore être harmonisés avec l'instance authentifiée.
+La procédure d'installation et l'initialisation des comptes restent à documenter.
+Les scripts d'export, de réimport et de comparaison utilisent désormais
+l'instance authentifiée sur le port 27019.
+La procédure d'export et de réimport est décrite ci-dessous.
 
 ## Schéma des documents
 
@@ -98,3 +99,40 @@ pas une synchronisation correcte si le CSV est réordonné ou raccourci.
 
 Le volume MongoDB conserve les données après recréation du conteneur.
 Il ne constitue pas une sauvegarde indépendante.
+
+## Export et réimport avec authentification
+
+MongoDB doit être démarré et les comptes lecture_app et migration_app
+doivent déjà exister dans la base migration_nosql.
+
+Exécuter les commandes suivantes dans la Console Python de JupyterLab,
+une à la fois :
+
+```python
+%run export_mongodb.py
+%run reimport_mongodb.py
+%run verification_reimport.py
+```
+
+1. Export : saisir le mot de passe de lecture_app.
+   Le fichier exports/sejours.jsonl existant est remplacé.
+2. Réimport : saisir le mot de passe de migration_app.
+   Une nouvelle collection de test horodatée est créée.
+   Conserver le nom affiché.
+3. Vérification : saisir ce nom exact, puis le mot de passe de lecture_app.
+   Le script compare chaque document source avec sa copie par _id.
+
+L'export utilise le format Extended JSON canonique pour conserver
+les types BSON lors du réimport.
+
+Résultat vérifié le 20/11/2026 :
+
+- Collection : sejours_reimport_test_20261120_142848_149350.
+- Documents source comparés : 55 500.
+- Documents dans la copie : 55 500.
+- Documents absents ou différents : 0.
+- Réimportation fidèle : OK.
+
+Le nom de collection change à chaque nouveau réimport.
+Les mots de passe sont demandés à l'exécution et ne sont pas écrits
+dans les scripts.
