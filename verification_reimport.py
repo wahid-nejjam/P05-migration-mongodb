@@ -1,15 +1,25 @@
 from pymongo import MongoClient
+from getpass import getpass
 
-nom_test = "sejours_reimport_test_20261119_215902_552177"
+nom_test = input("Nom exact de la collection de test : ").strip()
+if not nom_test.startswith("sejours_reimport_test_"):
+    raise ValueError("Le nom doit commencer par sejours_reimport_test_")
 nombre_verifies = 0
 nombre_ecarts = 0
 
+mot_de_passe = getpass("Mot de passe de lecture_app : ")
+
 with MongoClient(
-    "mongodb://127.0.0.1:27018/",
+    "mongodb://127.0.0.1:27019/",
+    username="lecture_app",
+    password=mot_de_passe,
+    authSource="migration_nosql",
     serverSelectionTimeoutMS=5000
 ) as client:
 
     base = client["migration_nosql"]
+    if nom_test not in base.list_collection_names():
+        raise ValueError("Collection de test introuvable : " + nom_test)
     source = base["sejours"]
     copie = base[nom_test]
 

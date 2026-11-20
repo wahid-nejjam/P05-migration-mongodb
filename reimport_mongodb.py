@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 from pathlib import Path
-
+from getpass import getpass
 from bson import json_util
 from pymongo import MongoClient
 
@@ -20,8 +20,13 @@ def main():
     nombre_lus = 0
     lot = []
 
+    mot_de_passe = getpass("Mot de passe de migration_app : ")
+
     with MongoClient(
-        "mongodb://127.0.0.1:27018/",
+        "mongodb://127.0.0.1:27019/",
+        username="migration_app",
+        password=mot_de_passe,
+        authSource="migration_nosql",
         serverSelectionTimeoutMS=5000
     ) as client:
 

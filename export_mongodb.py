@@ -1,5 +1,5 @@
 from pathlib import Path
-
+from getpass import getpass
 from bson import json_util
 from pymongo import MongoClient
 
@@ -13,8 +13,13 @@ def main():
     chemin_export = DOSSIER_EXPORT / "sejours.jsonl"
     nombre_exportes = 0
 
+    mot_de_passe = getpass("Mot de passe de lecture_app : ")
+
     with MongoClient(
-        "mongodb://127.0.0.1:27018/",
+        "mongodb://127.0.0.1:27019/",
+        username="lecture_app",
+        password=mot_de_passe,
+        authSource="migration_nosql",
         serverSelectionTimeoutMS=5000
     ) as client:
 
