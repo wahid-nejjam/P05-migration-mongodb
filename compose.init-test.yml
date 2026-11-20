@@ -1,0 +1,23 @@
+﻿name: migration-nosql-init-test
+
+services:
+  mongodb:
+    image: mongo:8.0
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin_projet5
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGODB_ADMIN_PASSWORD:?Mot de passe administrateur requis}
+      MONGODB_PASSWORD: ${MONGODB_PASSWORD:?Mot de passe migration_app requis}
+      MONGODB_READ_PASSWORD: ${MONGODB_READ_PASSWORD:?Mot de passe lecture_app requis}
+    ports:
+      - "127.0.0.1:27020:27017"
+    volumes:
+      - mongodb_init_data:/data/db
+      - type: bind
+        source: ./mongo-init
+        target: /docker-entrypoint-initdb.d
+        read_only: true
+        bind:
+          create_host_path: false
+
+volumes:
+  mongodb_init_data:
