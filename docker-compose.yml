@@ -1,0 +1,42 @@
+name: migration-nosql
+
+services:
+  mongodb:
+    image: mongo:8.0
+    command: ["mongod", "--auth"]
+    ports:
+      - "127.0.0.1:27019:27017"
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "quit(db.adminCommand('ping').ok ? 0 : 1)"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+
+  migration:
+    build: .
+    environment:
+      MONGODB_URI: mongodb://mongodb:27017/
+      MONGODB_USER: migration_app
+      MONGODB_PASSWORD: ${MONGODB_PASSWORD:?Mot de passe requis}
+      MONGODB_AUTH_SOURCE: migration_nosql
+    volumes:
+      - type: bind
+        source: ./healthcare_dataset.csv
+        target: /app/healthcare_dataset.csv
+        read_only: true
+        bind:
+          create_host_path: false
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+volumes:
+  mongodb_data:

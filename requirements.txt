@@ -1,0 +1,2 @@
+pymongo==4.20.0
+dnspython==2.9.2
