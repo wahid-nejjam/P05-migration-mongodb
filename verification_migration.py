@@ -1,3 +1,11 @@
+import os
+
+URI_VERIFICATION = os.environ.get(
+    "MONGODB_VERIFY_URI",
+    "mongodb://127.0.0.1:27019/"
+)
+
+
 from getpass import getpass
 
 mot_de_passe = getpass("Mot de passe de lecture_app : ")
@@ -14,7 +22,7 @@ nombre_ecarts = 0
 exemples_ecarts = []
 
 with MongoClient(
-    "mongodb://127.0.0.1:27019/",
+       URI_VERIFICATION,
     username="lecture_app",
     password=mot_de_passe,
     authSource="migration_nosql",
@@ -68,7 +76,7 @@ print("Comparaison complète : OK")
 
 
 with MongoClient(
-    "mongodb://127.0.0.1:27019/",
+        URI_VERIFICATION,
     username="lecture_app",
     password=mot_de_passe,
     authSource="migration_nosql",
