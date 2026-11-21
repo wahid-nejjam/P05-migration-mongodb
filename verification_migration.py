@@ -100,6 +100,34 @@ with MongoClient(
         }
     ])
 
-    for resultat in resultats:
-        print("Types stockés :", resultat["_id"])
-        print("Nombre de documents :", resultat["nombre"])
+    types_attendus = {
+    "age": "int",
+    "chambre": "int",
+    "montant": "decimal",
+    "admission": "date",
+    "sortie": "date"
+}
+
+total_types = 0
+types_incorrects = []
+
+for resultat in resultats:
+    print("Types stockés :", resultat["_id"])
+    print("Nombre de documents :", resultat["nombre"])
+
+    total_types += resultat["nombre"]
+
+    if resultat["_id"] != types_attendus:
+        types_incorrects.append(resultat)
+
+if types_incorrects:
+    raise RuntimeError(
+        f"Types BSON incorrects : {types_incorrects}"
+    )
+
+if total_types == 0 or total_types != nombre_verifies:
+    raise RuntimeError(
+        "Nombre incohérent lors du contrôle des types BSON"
+    )
+
+print("Contrôle des types BSON : OK")
