@@ -227,3 +227,16 @@ docker logs --tail 100 migration-nosql-init-test-mongodb-1
 Les variables sont retirées de la session PowerShell après le lancement.
 Elles restent accessibles dans la configuration du conteneur aux personnes
 disposant des droits Docker.
+
+## Test du refus d'un type incorrect
+
+Le contrôle des types BSON a également été testé avec une attente
+volontairement incorrecte : string à la place de int pour Age.
+
+Cette modification a été réalisée uniquement dans une copie du code
+en mémoire, exécutée sur l'instance de test du port 27020.
+
+Résultat : le script déclenche bien une RuntimeError signalant
+les types BSON incorrects. Le test négatif est réussi.
+
+Aucun document MongoDB ni fichier Python n'a été modifié par ce test.
