@@ -1,4 +1,4 @@
-﻿# Projet 5 - Migration CSV vers MongoDB
+# Projet 5 - Migration CSV vers MongoDB
 
 Auteur : NEJJAM Wahid
 
@@ -45,7 +45,8 @@ Aucun mot de passe ne doit être enregistré dans le dépôt.
 
 La migration et les contrôles décrits ci-dessus ont été exécutés.
 
-La procédure d'installation et l'initialisation des comptes restent à documenter.
+L'initialisation automatique des comptes sur une instance neuve est documentée et testée ci-dessous.
+La procédure globale d'installation et de lancement reste à finaliser.
 Les scripts d'export, de réimport et de comparaison utilisent désormais
 l'instance authentifiée sur le port 27019.
 La procédure d'export et de réimport est décrite ci-dessous.
@@ -240,3 +241,33 @@ Résultat : le script déclenche bien une RuntimeError signalant
 les types BSON incorrects. Le test négatif est réussi.
 
 Aucun document MongoDB ni fichier Python n'a été modifié par ce test.
+
+## Validation du CSV avant migration
+
+Avant toute connexion à MongoDB et toute écriture, migration.py
+contrôle intégralement le CSV :
+
+- présence des 15 colonnes attendues, sans colonne supplémentaire ;
+- absence de champ manquant, vide ou composé uniquement d'espaces ;
+- conversion des âges et numéros de chambre en entiers ;
+- conversion des montants en Decimal128 et refus des montants non finis ;
+- conversion des dates au format YYYY-MM-DD ;
+- date de sortie supérieure ou égale à la date d'admission ;
+- présence d'au moins une ligne de données.
+
+Une anomalie interrompt le traitement avant la connexion à MongoDB.
+Les montants négatifs et les doublons sont conservés.
+
+Tests vérifiés le 21/11/2026 :
+
+- CSV source : 55 500 lignes validées.
+- CSV temporaire avec Age vide : refus avec ValueError,
+  « Ligne 2 : champ vide : Age ».
+- Image Docker reconstruite et migration exécutée :
+  55 500 lignes traitées et 55 500 documents stockés.
+- Comparaison intégrale après cette exécution : aucun écart.
+- Contrôle des cinq champs BSON : OK pour les 55 500 documents.
+
+Le fichier est relu pour la migration après sa validation.
+Il ne doit pas être modifié entre les deux lectures.
+La validation préalable ne rend pas les écritures par lots transactionnelles.
