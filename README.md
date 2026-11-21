@@ -271,3 +271,75 @@ Tests vérifiés le 21/11/2026 :
 Le fichier est relu pour la migration après sa validation.
 Il ne doit pas être modifié entre les deux lectures.
 La validation préalable ne rend pas les écritures par lots transactionnelles.
+
+## Installation et lancement principal
+
+### Prérequis
+
+- Docker Desktop démarré avec les conteneurs Linux.
+- Docker Compose disponible : docker compose version.
+- Fichier healthcare_dataset.csv placé à la racine du projet.
+- Dossier mongo-init contenant 01-users.js.
+
+Python installé sur Windows n'est pas nécessaire pour la migration
+conteneurisée. Il est nécessaire pour exécuter localement les scripts
+Python de vérification, d'export et de réimport.
+
+### Démarrage depuis PowerShell
+
+Depuis le dossier du projet :
+
+```powershell
+.\demarrer.ps1
+```
+
+Le script demande les mots de passe des trois comptes.
+Sur un volume neuf, choisir et conserver ces mots de passe.
+Sur le volume existant, saisir les mots de passe actuels de l'instance
+principale accessible sur le port 27019.
+
+Le script valide la configuration, démarre MongoDB, attend son état
+healthy, construit l'image de migration et exécute migration.py.
+
+Sur un volume neuf, les comptes sont créés automatiquement.
+Sur un volume déjà initialisé, les comptes existants sont conservés.
+
+Le CSV est monté en lecture seule. Les données MongoDB sont conservées
+dans le volume mongodb_data.
+
+Les variables de mots de passe sont retirées de la session après
+l'exécution. Elles restent accessibles dans la configuration des
+conteneurs aux personnes disposant des droits Docker.
+
+### Résultat vérifié le 21/11/2026
+
+Les commandes utilisées par le script ont été exécutées avec succès
+sur le volume principal existant :
+
+- 55 500 lignes traitées et 55 500 documents stockés.
+- Comparaison complète après migration : aucun écart.
+- Contrôle des cinq champs BSON : OK.
+
+La syntaxe du fichier demarrer.ps1 a également été vérifiée.
+Le lancement de demarrer.ps1 a été testé avec succès le 21/11/2026
+sur le volume principal existant : 55 500 documents et contrôle du nombre OK.
+
+### Arrêt de MongoDB
+
+```powershell
+docker stop migration-nosql-mongodb-1
+```
+
+Cette commande arrête le conteneur et conserve son volume.
+
+### Autorisation temporaire des scripts PowerShell
+
+Si PowerShell indique que l'exécution des scripts est désactivée,
+autoriser les scripts locaux uniquement pour le terminal courant :
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+.\demarrer.ps1
+```
+
+Ce réglage disparaît à la fermeture du terminal.
