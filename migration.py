@@ -41,8 +41,69 @@ def convertir_ligne(ligne):
 
     return document
 
+def verifier_csv(chemin):
+    colonnes_attendues = {
+        "Name", "Age", "Gender", "Blood Type",
+        "Medical Condition", "Date of Admission",
+        "Doctor", "Hospital", "Insurance Provider",
+        "Billing Amount", "Room Number", "Admission Type",
+        "Discharge Date", "Medication", "Test Results"
+    }
+
+    nombre = 0
+
+    with chemin.open(encoding="utf-8-sig", newline="") as fichier:
+        lecteur = csv.DictReader(fichier, strict=True)
+        colonnes = lecteur.fieldnames or []
+
+        if (
+            len(colonnes) != len(colonnes_attendues)
+            or set(colonnes) != colonnes_attendues
+        ):
+            raise ValueError("Colonnes du CSV incorrectes.")
+
+        for numero, ligne in enumerate(lecteur, start=2):
+            if None in ligne:
+                raise ValueError(
+                    f"Ligne {numero} : colonnes supplémentaires."
+                )
+
+            for champ in colonnes:
+                valeur = ligne.get(champ)
+                if valeur is None or not valeur.strip():
+                    raise ValueError(
+                        f"Ligne {numero} : champ vide : {champ}"
+                    )
+
+            try:
+                document = convertir_ligne(ligne)
+
+                if not document["Billing Amount"].to_decimal().is_finite():
+                    raise ValueError("Montant non fini.")
+
+                if (
+                    document["Discharge Date"]
+                    < document["Date of Admission"]
+                ):
+                    raise ValueError("Sortie antérieure à l'admission.")
+
+            except Exception as erreur:
+                raise ValueError(
+                    f"Ligne {numero} : conversion ou valeur invalide."
+                ) from erreur
+
+            nombre += 1
+
+    if nombre == 0:
+        raise ValueError("Le CSV ne contient aucune donnée.")
+
+    print("Contrôle préalable du CSV : OK")
+    print("Lignes validées :", nombre)
+    return nombre
 
 def main():
+    verifier_csv(CHEMIN_CSV)
+
     nombre_lignes = 0
     operations = []
 
@@ -101,4 +162,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main() 
+
