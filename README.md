@@ -175,7 +175,10 @@ Changer les variables ne modifie pas les mots de passe des comptes existants.
   acknowledged=true, matchedCount=0, modifiedCount=0, upsertedCount=0.
 
 Le test n'a ajouté ni modifié de document.
-La migration complète du CSV sur cette instance neuve reste à tester.
+La migration complète du CSV sur cette instance neuve a été testée :
+55 500 lignes traitées et 55 500 documents stockés.
+La comparaison intégrale ne relève aucun document absent ou différent.
+Les cinq types BSON contrôlés sont conformes pour les 55 500 documents.
 
 ### Commande de démarrage sous PowerShell
 
