@@ -6,6 +6,8 @@
 
 **NEJJAM Wahid** · Data Engineering · OpenClassrooms
 
+**Cahier des charges · Analyse fonctionnelle · Planning · Coût · Réalisation**
+
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-8.0-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -32,38 +34,332 @@ La première commande demande les secrets de lancement ; la seconde demande celu
 
 ## Sommaire
 
-- [1. Besoin et périmètre](#besoin)
-- [2. Workflow de toutes les tâches](#workflow)
-- [3. Architecture et connexions](#architecture)
-- [4. Fichiers et responsabilités](#fichiers)
-- [5. Installation et lancement](#installation)
-- [6. Exécutions et contrôles](#executions)
-- [7. Dictionnaire des 15 champs](#dictionnaire)
-- [8. Authentification et droits](#droits)
-- [9. Export et réimport](#export)
-- [10. Instance neuve et tests négatifs](#tests)
-- [11. Résultats et preuves](#resultats)
-- [12. Limites et évolutions](#limites)
-- [13. Préparation de la remise](#remise)
+| Partie | Accès direct |
+| --- | --- |
+| [1. Contexte et cahier des charges](#cahier-des-charges) | Périmètre, livrables, exigences et recette. |
+| [2. Analyse fonctionnelle](#analyse-fonctionnelle) | Bête à cornes, pieuvre, hiérarchisation, SADT et FAST A1 à A8. |
+| [3. Planning prévisionnel](#planning) | Charges, dépendances et portée du chemin critique. |
+| [4. Coût prévisionnel de l’étude](#cout) | Hypothèses et valorisation par lot. |
+| [5. Travaux et exécutions](#travaux) | [Workflow](#workflow), [architecture](#architecture), [fichiers](#fichiers), [installation](#installation), [commandes](#executions), [dictionnaire](#dictionnaire), [droits](#droits), [export](#export), [tests](#tests). |
+| [6. Bilan et perspectives](#bilan) | [Résultats](#resultats), [traçabilité](#tracabilite), [limites](#limites), [AWS](#etude-aws) et [remise](#remise). |
 
 <a id="besoin"></a>
-## 1. Besoin et périmètre
+<a id="cahier-des-charges"></a>
+## 1. Contexte et cahier des charges
 
-Dans le scénario de la mission, **Boris**, chef de projet chez **DataSoluTech**, demande de migrer un fichier de séjours médicaux vers MongoDB et de rendre cette migration reproductible avec Docker.
+### 1.1 Contexte et demande de Boris
 
-| Fonction | Réponse du projet |
+Dans le scénario OpenClassrooms, **DataSoluTech** fournit des solutions de gestion et d’analyse de données. Un client rencontre des difficultés de scalabilité dans ses traitements quotidiens. **Boris**, chef de projet, confie au stagiaire Data Engineer la migration d’un CSV de séjours médicaux vers MongoDB, sa conteneurisation et une recherche sur les options AWS.
+
+Ce cahier des charges reformule la mission et précise la recette du prototype. Les critères proposés ci-dessous ne constituent pas une validation contractuelle du client. Source : dossier de mission et consignes de livrables et de soutenance fournis dans le projet.
+
+### 1.2 Périmètre, acteurs et livrables
+
+| Élément | Définition |
 | --- | --- |
-| **FP1 · Migrer fidèlement** | Valider le CSV, conserver ses valeurs, typer les champs et comparer les documents stockés. |
-| **FP2 · Permettre l’exploitation** | Fournir des accès différenciés, des opérations CRUD, un index et des exports typés. |
-| **Qualité** | Refus d’une source invalide avant connexion du script à MongoDB ; contrôles après chargement. |
-| **Portabilité et persistance** | Services MongoDB et Python décrits par Compose ; CSV monté en lecture seule et volume de données. |
-| **Reproductibilité** | Scripts versionnés, dépendances fixées, lancement PowerShell et procédures explicites. |
-| **Étude cloud** | Recherches sur les options AWS ; le déploiement cloud reste hors des exécutions réalisées. |
+| Demandeur et relecteur | Boris, chef de projet DataSoluTech, avant présentation au client. |
+| Réalisation | NEJJAM Wahid, dans le rôle de stagiaire Data Engineer. |
+| Utilisateurs | Équipe data et opérateurs autorisés, avec des droits distincts. |
+| Entrée | `healthcare_dataset.csv`, fourni séparément : 15 colonnes, 55 500 lignes dans le fichier étudié. |
+| Sortie principale | Documents typés dans `migration_nosql.sejours`, contrôles et procédures d’exploitation. |
+| Grain | Un document par ligne de séjour, avec les 15 champs source et `_id`. Le nom ne définit pas un patient unique. |
+| Réalisation locale | Validation, migration, comparaison, rôles, Docker, CRUD, index, export et réimport de test. |
+| Étude documentaire | Comparaison des options AWS, sans déploiement réalisé. |
+| Travaux complémentaires | TLS, sauvegarde indépendante, reprise après incident et tests de charge. |
 
-**Grain retenu : un document par ligne de séjour.** Le nom ne constitue pas un identifiant unique de patient.
+**Livrables exigés :** lien du dépôt GitHub des scripts, README détaillé, fichier `docker-compose.yml` et présentation. Le dépôt contient les fichiers nécessaires au fonctionnement de Compose. L’accès au dépôt privé doit être accordé à l’évaluateur.
+
+### 1.3 Exigences et recette
+
+| Réf. | Exigence | Critère de validation | Moyen de preuve / portée |
+| --- | --- | --- | --- |
+| E01 / FP1 | Migrer fidèlement les séjours | 55 500 documents pour la source étudiée, aucun document absent ou différent | [Comparaison complète](#executions). |
+| E02 / FC1 | Refuser une source techniquement invalide | En-tête attendu, champs renseignés, conversions valides, montants finis, dates cohérentes | `verifier_csv` avant la connexion du script ; exemple `Age` vide refusé. |
+| E03 / FC1 | Conserver les types utiles | Deux entiers, deux dates et un Decimal128 ; textes conservés | [Dictionnaire](#dictionnaire) et contrôle des cinq champs BSON. |
+| E04 / FP2 | Permettre l’exploitation | CRUD sur collection de test, index non unique, export typé et réimport fidèle | [Exécutions](#executions) et [export / réimport](#export). |
+| E05 / FC2 | Différencier les accès | Administration, `readWrite`, `read` ; lecture autorisée et écriture lecteur refusée | [Rôles et essais](#droits). TLS reste à préparer. |
+| E06 / FC3 | Conteneuriser la migration et MongoDB | Deux services, source en lecture seule, attente MongoDB et volume persistant | [Architecture](#architecture), Compose et contrôle de persistance. |
+| E07 / FC4 | Reproduire le même traitement | Même CSV inchangé : effectif stable et contenu conforme après relance | Identifiant de ligne et upsert. Ne couvre pas un CSV réordonné ou raccourci. |
+| E08 / FC4 | Transmettre et versionner | Procédure, schéma, rôles, dépendances et commandes consultables | README et scripts GitHub, données et secrets exclus. |
+| E09 / FC5 | Étudier les options AWS | Expliquer le rôle, les avantages et les limites de S3, ECS, DocumentDB et RDS | [Étude AWS](#etude-aws). Corriger la formulation « RDS pour MongoDB ». |
+| E10 | Préparer la soutenance | Contexte, choix, schémas, architecture et démonstration locale en 15 minutes | Support principal, puis 10 minutes de discussion et 5 de débrief. |
+
+### 1.4 Règles de décision
+
+La recette distingue le résultat attendu, la preuve consignée et le résultat d’une nouvelle exécution. Les 534 occurrences supplémentaires de doublons et les 108 montants négatifs restent conservés, faute de règle métier autorisant leur suppression. Aucun seuil de latence, débit, disponibilité ou budget cloud n’a été fixé : ces sujets restent à cadrer, sans résultat de performance inventé.
+
+<a id="analyse-fonctionnelle"></a>
+## 2. Analyse fonctionnelle
+
+### 2.1 Bête à cornes : expression du besoin
+
+| Question | Réponse |
+| --- | --- |
+| À qui le système rend-il service ? | À Boris et à l’équipe data de DataSoluTech, pour préparer la réponse au client. |
+| Sur quoi agit-il ? | Sur les données de séjours contenues dans le CSV et leur représentation dans MongoDB. |
+| Dans quel but ? | Migrer fidèlement les séjours et permettre leur exploitation avec des accès maîtrisés et une procédure reproductible. |
+
+### 2.2 Pieuvre : interactions et fonctions de service
+
+```mermaid
+flowchart TD
+    CSV["CSV source"] ---|FP1| S["Système de migration des séjours"]
+    S ---|FP1 et FP2| DB["Données MongoDB"]
+    U["Boris et équipe data"] ---|FP2| S
+    Q["Règles qualité"] ---|FC1| S
+    A["Droits d’accès"] ---|FC2| S
+    D["Environnement Docker"] ---|FC3| S
+    G["Documentation et Git"] ---|FC4| S
+    C["Environnement cloud à étudier"] ---|FC5| S
+```
+
+Les traits représentent les interactions, pas l’ordre d’exécution. **FP1** relie le CSV aux données MongoDB à travers le système. **FP2** relie les données MongoDB à Boris et à l’équipe data. Les **FC** expriment les contraintes imposées au système.
+
+| Code | Fonction ou contrainte |
+| --- | --- |
+| FP1 | Migrer fidèlement les données du CSV vers MongoDB. |
+| FP2 | Permettre à Boris et à l’équipe data d’exploiter les données MongoDB. |
+| FC1 | Respecter les règles de qualité technique et contrôler les types. |
+| FC2 | Maîtriser les accès selon les responsabilités. |
+| FC3 | Assurer la portabilité de l’environnement et la persistance des données. |
+| FC4 | Documenter, versionner et reproduire l’exécution. |
+| FC5 | Étudier la compatibilité, le coût et l’exploitation des options cloud. |
+
+### 2.3 Hiérarchisation proposée, pondération de 1 à 3
+
+Chaque paire indique la fonction privilégiée et l’intensité de la préférence : **1 légère, 2 nette, 3 forte**. Cette pondération est une proposition d’analyse, à discuter avec Boris. Une contrainte reste obligatoire même si elle obtient zéro point.
+
+| Fonction | FP2 | FC1 | FC2 | FC3 | FC4 | FC5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| FP1 | FP1 · 2 | FP1 · 2 | FP1 · 1 | FP1 · 3 | FP1 · 3 | FP1 · 3 |
+| FP2 | — | FC1 · 1 | FC2 · 2 | FP2 · 1 | FP2 · 2 | FP2 · 2 |
+| FC1 | — | — | FC2 · 1 | FC1 · 2 | FC1 · 2 | FC1 · 3 |
+| FC2 | — | — | — | FC2 · 2 | FC2 · 3 | FC2 · 3 |
+| FC3 | — | — | — | — | FC3 · 1 | FC3 · 2 |
+| FC4 | — | — | — | — | — | FC4 · 1 |
+
+| Rang | Fonction | Points | Part du total |
+| --- | --- | ---: | ---: |
+| 1 | FP1 · Migration | 14 | 33,33 % |
+| 2 | FC2 · Accès | 11 | 26,19 % |
+| 3 | FC1 · Qualité | 8 | 19,05 % |
+| 4 | FP2 · Exploitation | 5 | 11,90 % |
+| 5 | FC3 · Portabilité | 3 | 7,14 % |
+| 6 | FC4 · Reproductibilité | 1 | 2,38 % |
+| 7 | FC5 · Étude cloud | 0 | 0,00 % |
+| | **Total** | **42** | **100,00 %** |
+
+### 2.4 SADT : vue globale A0
+
+```mermaid
+flowchart TD
+    C["Contrôles : qualité, types, droits et critères de recette"] --> A0["A0 : migrer et rendre exploitables les séjours"]
+    E["Entrée : CSV, 15 colonnes et 55 500 lignes"] --> A0
+    M["Moyens : Python, MongoDB, Docker, scripts, PowerShell et opérateur"] --> A0
+    A0 --> S["Sorties : documents BSON, résultats de contrôle et exports typés"]
+```
+
+L’étude documentaire AWS relève de FC5 et accompagne la mission. Elle n’est pas une étape du traitement local A0. Le diagramme distingue les données transformées, les règles qui encadrent la transformation et les moyens employés.
+
+### 2.5 FAST général : du besoin aux moyens
+
+Le FAST se lit du **but** vers les fonctions techniques en demandant « Comment ? », et en sens inverse en demandant « Dans quel but ? ». Il complète le [workflow chronologique](#workflow).
+
+| Besoin | Fonction technique | Moyens principaux |
+| --- | --- | --- |
+| FP1 | A1 · Préparer et valider | CSV et contrôles Python. |
+| FP1 | A2 · Convertir et migrer | Types BSON, identifiant de ligne et upsert. |
+| FP1 | A3 · Prouver la fidélité | Comparaison intégrale et contrôle `$type`. |
+| FP2 | A4 · Maîtriser les accès | Comptes, rôles et essais d’autorisation. |
+| FP2 | A5 · Reproduire et conserver | Compose, PowerShell et volume persistant. |
+| FP2 | A6 · Exploiter et restituer | CRUD, index et Extended JSON. |
+| FP2 | A7 · Documenter et transmettre | README, Git et dépôt GitHub. |
+| Transversal | A8 · Diagnostiquer les incidents | Interpréteurs, syntaxe, ports, ressources et connexions. |
+
+### 2.6 FAST détaillés A1 à A8
+
+Les tableaux suivants conservent le détail fonctionnel auparavant placé en réserve dans le diaporama. Les résultats historiques sont regroupés dans le [bilan](#resultats), avec leurs limites.
+
+<details>
+<summary><strong>A1 · Préparer et valider les données</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT1.1 Situer les fichiers et les outils | Path et dossier du script ; JupyterLab, %run |
+| FT1.2 Lire et profiler le CSV | DictReader, utf-8-sig ; Vides et doublons |
+| FT1.3 Contrôler nombres et dates | int, Decimal, strptime ; Ordre des dates |
+| FT1.4 Conserver les valeurs source | 534 doublons conservés ; 108 montants négatifs |
+| FT1.5 Refuser un CSV invalide | verifier_csv avant connexion ; Age vide : refus |
+
+</details>
+
+<details>
+<summary><strong>A2 · Convertir et migrer fidèlement</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT2.1 Structurer le traitement | main, convertir_ligne ; Garde __name__ |
+| FT2.2 Conserver le grain séjour | Un document par ligne ; 15 champs source |
+| FT2.3 Convertir les valeurs | Entiers, Decimal128 ; Dates BSON |
+| FT2.4 Identifier et charger par lots | Identifiant de ligne stable ; Upsert par lots de 1 000 |
+| FT2.5 Rejouer la configuration | idx_name dans main ; Compilation du script |
+
+</details>
+
+<details>
+<summary><strong>A3 · Prouver la fidélité et les types</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT3.1 Comparer chaque document | Relecture du CSV ; find_one par _id |
+| FT3.2 Réconcilier les compteurs | Lignes, documents stockés ; et documents comparés |
+| FT3.3 Vérifier les types BSON | Agrégation $type ; RuntimeError si incohérence |
+| FT3.4 Tester un refus de type | Attente Age=string ; Code testé en mémoire |
+| FT3.5 Garder la connexion ouverte | Curseur lu dans le bloc ; with MongoClient |
+
+</details>
+
+<details>
+<summary><strong>A4 · Maîtriser les accès à MongoDB</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT4.1 Séparer les responsabilités | Administrateur dans admin ; Applications dans la base |
+| FT4.2 Authentifier les connexions | --auth, authSource ; getpass et variables |
+| FT4.3 Limiter les opérations | migration_app : readWrite ; lecture_app : read |
+| FT4.4 Initialiser un volume neuf | 01-users.js ; Compose de test neuf |
+| FT4.5 Tester les autorisations | Lecture autorisée ; Écriture du lecteur refusée |
+
+</details>
+
+<details>
+<summary><strong>A5 · Reproduire et conserver l’exécution</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT5.1 Décrire les dépendances | Dépendances et Dockerfile ; .dockerignore restrictif |
+| FT5.2 Relier données et services | CSV en lecture seule ; réseau et ports distincts |
+| FT5.3 Attendre puis exécuter | healthcheck, depends_on ; logs et code de sortie |
+| FT5.4 Conserver les documents | Volume mongodb_data ; recréation sans migration |
+| FT5.5 Automatiser le lancement | demarrer.ps1, contrôles ; secrets retirés en finally |
+
+</details>
+
+<details>
+<summary><strong>A6 · Exploiter, indexer et restituer</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT6.1 Manipuler un document de test | Créer, lire, modifier ; Supprimer le document test |
+| FT6.2 Réduire les lectures testées | idx_name sur Name ; explain / executionStats |
+| FT6.3 Exporter sans perdre les types | export_mongodb.py ; Extended JSON canonique |
+| FT6.4 Réimporter dans une copie | Copie horodatée distincte ; insert_many par lots |
+| FT6.5 Prouver le réimport fidèle | Comparer par _id ; Vérifier toutes les valeurs |
+
+</details>
+
+<details>
+<summary><strong>A7 · Documenter, tracer et transmettre</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT7.1 Documenter les procédures | README : procédures ; Contrôles et limites |
+| FT7.2 Exclure données et secrets | .gitignore, git ls-files ; CSV et exports exclus |
+| FT7.3 Contrôler et enregistrer | Diff, commits et état Git ; Contrôle des espaces |
+| FT7.4 Rechercher des secrets ciblés | Scan ciblé de l’historique ; 31 versions, 0 suspecte |
+| FT7.5 Transmettre le dépôt privé | GCM, origin et push ; main suit origin/main |
+
+</details>
+
+<details>
+<summary><strong>A8 · Diagnostiquer et corriger les incidents</strong></summary>
+
+| Fonction technique | Solutions et contrôles |
+| --- | --- |
+| FT8.1 Identifier le bon interpréteur | PowerShell, Python ; Et mongosh distincts |
+| FT8.2 Corriger la syntaxe | compile et ParseFile ; Indentation et placement |
+| FT8.3 Corriger l’environnement | Image, ports et accès ; RemoteSigned local |
+| FT8.4 Réconcilier éditeur et disque | Recharger depuis le disque ; Vérifier le diff |
+| FT8.5 Rétablir ressources et accès | Curseur dans with ; PATH Git et relance GCM |
+
+</details>
+
+### 2.7 Traçabilité du journal vers les fonctions
+
+Le journal historique comprend 68 pages et 62 sections. Il conserve aussi d’anciens états : la configuration de référence décrite ici est `migration_nosql.sejours`, avec identifiants de ligne et Decimal128. Un ancien kit basé sur `projet5_sante.admissions`, SHA-256 et montants arrondis ne doit pas être utilisé pour reproduire cette version.
+
+| Fonction | Sections du journal |
+| --- | --- |
+| A1 · Données | 1–8, 46–47 |
+| A2 · Migration | 12–14, 20 |
+| A3 · Fidélité | 15–17, 31, 37, 44–45, 52, 59 |
+| A4 · Accès | 32–36, 42–43 |
+| A5 · Exécution | 24–30, 49–50, 54–56 |
+| A6 · Exploitation | 9–11, 18–19, 21–23, 41, 58 |
+| A7 · Transmission | 38–40, 48, 51, 53, 57, 60–62 |
+| A8 · Diagnostic | Transversal aux incidents des sections précédentes. |
+
+Le journal est une pièce de travail conservée séparément, pas un fichier annoncé comme présent dans ce dépôt. La correspondance entre FP, FC, tâches et preuves figure aussi dans le [bilan de traçabilité](#tracabilite).
+
+<a id="planning"></a>
+## 3. Planning prévisionnel
+
+### 3.1 Hypothèses de charge
+
+**Scénario prévisionnel de référence : 80 heures**, réparties par hypothèse en 40 heures supervisées et 40 heures personnelles. Ce budget reprend l’estimation du support de préparation ; il ne constitue pas un relevé du temps réellement passé. La fenêtre du 10 au 25 novembre 2026 était une hypothèse initiale, sans valeur de suivi réel.
+
+| Lot | Travaux prévus | Prédécesseur logique | Charge estimée | Sortie attendue |
+| --- | --- | --- | ---: | --- |
+| P1 | Cadrage, cahier des charges, analyse fonctionnelle et profilage | — | 15 h | Besoin, exigences et source caractérisés. |
+| P2 | Migration Python et environnement Docker | P1 | 24 h | Chargement et environnement reproductibles. |
+| P3 | Tests, contrôles et documentation technique | P2 | 19 h | Comparaisons, droits et procédures documentés. |
+| P4 | Recherches AWS | P1 | 7 h | Comparaison documentaire et limites. |
+| P5 | Support, remise et répétition | P3 et P4 | 15 h | Livrables cohérents et oral répété. |
+| | **Total** | | **80 h** | |
+
+### 3.2 Dépendances et chemin critique
+
+```mermaid
+flowchart TD
+    P1["P1 : cadrage et profilage, 15 h"] --> P2["P2 : migration et Docker, 24 h"]
+    P1 --> P4["P4 : étude AWS, 7 h"]
+    P2 --> P3["P3 : tests et documentation, 19 h"]
+    P3 --> P5["P5 : support et répétition, 15 h"]
+    P4 --> P5
+```
+
+Le chemin logique **P1–P2–P3–P5 totalise 73 h**, si P4 peut progresser en parallèle sans contrainte de ressources. La charge globale reste **80 h**. Pour une personne réalisant seule toutes les tâches, il faut planifier ces 80 h selon ses disponibilités : les 73 h ne sont ni une durée calendaire garantie ni un temps d’exécution mesuré. Aucun Gantt de réalisation n’est déduit du journal.
+
+<a id="cout"></a>
+## 4. Coût prévisionnel de l’étude
+
+### 4.1 Base de calcul
+
+La valorisation indicative retient **700 € HT par journée de 7 h**, soit **100 € HT/h**. C’est une hypothèse de comparaison, pas une facture ni un coût réellement engagé. Le périmètre couvre le travail de cadrage, de développement, de contrôle et de préparation de la remise.
+
+| Lot | Charge | Tarif horaire hypothétique | Valorisation HT |
+| --- | ---: | ---: | ---: |
+| P1 · Cadrage et profilage | 15 h | 100 € | 1 500 € |
+| P2 · Migration et Docker | 24 h | 100 € | 2 400 € |
+| P3 · Tests et documentation | 19 h | 100 € | 1 900 € |
+| P4 · Étude AWS | 7 h | 100 € | 700 € |
+| P5 · Support et répétition | 15 h | 100 € | 1 500 € |
+| **Total** | **80 h** | | **8 000 € HT** |
+
+**Calcul :** 80 h × (700 € / 7 h) = 8 000 € HT. Les heures personnelles sont comprises dans cette valorisation du travail total ; elles ne s’ajoutent pas une seconde fois.
+
+### 4.2 Limites du chiffrage
+
+Le montant exclut l’infrastructure, les licences éventuelles, les frais et tout déploiement AWS. Les travaux futurs de TLS, de sauvegarde indépendante, de reprise après incident et de tests de charge nécessitent un cadrage et un chiffrage complémentaires. Aucun montant TTC ni tarif cloud n’est déduit sans hypothèse adaptée. Les temps réellement passés n’ayant pas été chronométrés, aucun écart budgétaire prévu/réalisé n’est calculé.
+
+<a id="travaux"></a>
+## 5. Travaux réalisés et procédures d’exécution
+
+Cette partie décrit les scripts présents dans le dépôt, leurs commandes et les résultats à contrôler. Les opérations restent distinctes : le lanceur automatise la migration, tandis que les vérifications, les exercices et les exports se déclenchent séparément. Les preuves historiques et les travaux complémentaires sont regroupés dans le [bilan](#bilan).
+
 
 <a id="workflow"></a>
-## 2. Workflow de toutes les tâches
+### 5.1 Workflow de toutes les tâches
 
 Le diagramme représente l’ordre de travail et les décisions de contrôle. La migration est automatisée par le lanceur ; les vérifications, exercices et exports se déclenchent séparément. Il ne s’agit pas d’une chaîne CI/CD exécutée par GitHub Actions.
 
@@ -97,7 +393,7 @@ flowchart TD
     class E,C,I incident
 ```
 
-### Tableau des tâches et des exécutions
+#### Tableau des tâches et des exécutions
 
 **Repères :** A1 préparation, A2 migration, A3 preuves, A4 accès, A5 environnement, A6 exploitation, A7 documentation. **A8** couvre le diagnostic transversal des erreurs.
 
@@ -106,7 +402,7 @@ flowchart TD
 | 1 · A7 | Récupérer les scripts | Git : `git clone`, puis `git status -sb` | Dépôt accessible et révision connue. |
 | 2 · A5 | Préparer Docker et les dépendances locales | PowerShell : `docker info`, `docker compose version`, `python -m pip install -r requirements.txt` | Moteur disponible ; interpréteur local prêt pour les contrôles. |
 | 3 · A1 | Placer le CSV à la racine | Fichier local `healthcare_dataset.csv` | Source présente, sans l’ajouter à Git. |
-| 4 · A1 | Valider la source seule | `verifier_csv` dans [migration.py](migration.py) ; commande en section 6 | 15 colonnes et 55 500 lignes valides pour le fichier étudié. |
+| 4 · A1 | Valider la source seule | `verifier_csv` dans [migration.py](migration.py) ; [commande de validation](#executions) | 15 colonnes et 55 500 lignes valides pour le fichier étudié. |
 | 5 · A4/A5 | Initialiser et démarrer MongoDB | PowerShell : `.\demarrer.ps1` ; [01-users.js](mongo-init/01-users.js) sur volume vide | Comptes créés à la première initialisation ; état healthy. |
 | 6 · A2 | Charger les séjours | `migration.py`, exécuté par le même lanceur | 55 500 documents ; lots de 1 000 puis dernier lot de 500. |
 | 7 · A3 | Comparer et contrôler les types | `python verification_migration.py` | 0 absent ou différent ; cinq champs BSON conformes. |
@@ -119,13 +415,13 @@ flowchart TD
 | 14 · A6 | Réimporter | `python reimport_mongodb.py` | Nouvelle collection `sejours_reimport_test_<horodatage>`. |
 | 15 · A3/A6 | Comparer le réimport | `python verification_reimport.py` | 0 écart et effectifs identiques. |
 | 16 · A4/A5 | Tester un volume neuf isolé | [compose.init-test.yml](compose.init-test.yml), port 27020 | Création automatique des comptes et migration contrôlée. |
-| 17 · A1/A3 | Vérifier les refus attendus | CSV temporaire avec `Age` vide ; attente BSON incorrecte dans une copie en mémoire | Erreurs bloquantes documentées en section 10. |
+| 17 · A1/A3 | Vérifier les refus attendus | CSV temporaire avec `Age` vide ; attente BSON incorrecte dans une copie en mémoire | Erreurs bloquantes documentées dans les [tests négatifs](#tests). |
 | 18 · A7 | Enregistrer le travail | `git diff --check`, revue des fichiers, commit et push | Code et documentation versionnés ; données et secrets exclus. |
 | 19 · Étude | Comparer les options AWS | Recherche documentaire et échanges avec le mentor | Utilité, limites et critères de coût explicités ; aucun déploiement annoncé. |
 | 20 · A7 | Préparer la remise et l’oral | README, lien GitHub, Compose, présentation et autoévaluation | Fichiers cohérents, accès évaluateur et démonstration répétée. |
 
 <a id="architecture"></a>
-## 3. Architecture et connexions
+### 5.2 Architecture et connexions
 
 ```mermaid
 flowchart TD
@@ -154,7 +450,7 @@ flowchart TD
 Le healthcheck vérifie la disponibilité de MongoDB. La réussite d’un `ping` ne prouve pas les autorisations de lecture ou d’écriture.
 
 <a id="fichiers"></a>
-## 4. Fichiers et responsabilités
+### 5.3 Fichiers et responsabilités
 
 | Fichier | Responsabilité |
 | --- | --- |
@@ -174,9 +470,9 @@ Le healthcheck vérifie la disponibilité de MongoDB. La réussite d’un `ping`
 Le CSV est fourni séparément par la mission. Les exports et les fichiers de secrets restent locaux, exclus du dépôt.
 
 <a id="installation"></a>
-## 5. Installation et lancement
+### 5.4 Installation et lancement
 
-### Prérequis
+#### Prérequis
 
 - Docker Desktop démarré avec les **conteneurs Linux** et Docker Compose disponible.
 - Git pour cloner le dépôt privé avec un compte autorisé, ou une archive du dépôt extraite localement.
@@ -184,7 +480,7 @@ Le CSV est fourni séparément par la mission. Les exports et les fichiers de se
 - Python local pour les scripts de vérification, de CRUD, d’export et de réimport. La migration conteneurisée utilise le Python de l’image.
 - Les fichiers [docker-compose.yml](docker-compose.yml), [Dockerfile](Dockerfile) et le dossier [mongo-init](mongo-init) conservés dans leur organisation d’origine.
 
-### Récupérer le projet
+#### Récupérer le projet
 
 Dans **PowerShell** :
 
@@ -197,7 +493,7 @@ docker compose version
 
 Placer ensuite le CSV à la **racine du dépôt**, à côté de `migration.py`. Ne pas le déplacer dans un dossier `data/` : le Compose actuel attend `./healthcare_dataset.csv`.
 
-### Installer les dépendances des contrôles locaux
+#### Installer les dépendances des contrôles locaux
 
 Dans le terminal Python utilisé pour les scripts :
 
@@ -207,7 +503,7 @@ python -m pip install -r requirements.txt
 
 Si JupyterLab est déjà utilisé, installer les dépendances dans son noyau avec `%pip install -r requirements.txt`. JupyterLab n’est pas une dépendance de l’image de migration ; les commandes `python ...` fonctionnent aussi depuis un terminal local correctement configuré.
 
-### Lancer la migration
+#### Lancer la migration
 
 Depuis la racine du projet, dans **PowerShell** :
 
@@ -255,9 +551,9 @@ Ce réglage disparaît à la fermeture du terminal et ne remplace pas les politi
 </details>
 
 <a id="executions"></a>
-## 6. Exécutions et contrôles
+### 5.5 Exécutions et contrôles
 
-### A1 · Vérifier le CSV sans écrire dans MongoDB
+#### A1 · Vérifier le CSV sans écrire dans MongoDB
 
 Depuis la racine, dans un **terminal Python local** :
 
@@ -267,7 +563,7 @@ python -c "from migration import CHEMIN_CSV, verifier_csv; verifier_csv(CHEMIN_C
 
 Ce contrôle exige les 15 colonnes attendues, refuse les champs vides et les conversions invalides, vérifie les montants finis et la chronologie des dates, et refuse un CSV sans données. Il conserve les doublons et les montants négatifs.
 
-### A3 · Comparer tout le contenu et les types BSON
+#### A3 · Comparer tout le contenu et les types BSON
 
 MongoDB doit rester démarré. Dans un **terminal Python local** :
 
@@ -295,7 +591,7 @@ Contrôle des types BSON : OK
 
 Les cinq champs contrôlés sont `Age`, `Room Number`, `Billing Amount`, `Date of Admission` et `Discharge Date`.
 
-### A6 · Analyser le CSV et exécuter le CRUD
+#### A6 · Analyser le CSV et exécuter le CRUD
 
 ```powershell
 python exercices_crud.py
@@ -305,7 +601,7 @@ Alternative JupyterLab : `%run exercices_crud.py`.
 
 Ce script demande le mot de passe de `migration_app`, affiche les contrôles de qualité, puis crée, relit, modifie et supprime **`test_ligne_csv_2` dans `sejours_test`**. Il affiche un exemple de document source : réserver cet affichage aux données pédagogiques autorisées. L’exercice n’écrit pas dans la collection principale `sejours`.
 
-### A6 · Examiner l’index
+#### A6 · Examiner l’index
 
 Ouvrir **mongosh** avec le compte de lecture, depuis PowerShell :
 
@@ -330,11 +626,11 @@ printjson({
 
 Cette commande suppose une collection déjà chargée. `idx_name` est un index **ascendant non unique** sur `Name`. Les compteurs dépendent de la valeur recherchée et de l’état présent de la base. Le résultat historique « 55 500 documents examinés puis 1 » concerne une recherche exacte ; aucune accélération temporelle globale n’est déduite.
 
-### A2/A5 · Rejouer le même fichier
+#### A2/A5 · Rejouer le même fichier
 
 Relancer `.\demarrer.ps1`, puis `python verification_migration.py`. Le total doit rester stable pour le **même CSV inchangé**. L’identifiant par numéro de ligne ne constitue pas une synchronisation générale d’un CSV réordonné ou raccourci.
 
-### A5 · Arrêter et observer le conteneur
+#### A5 · Arrêter et observer le conteneur
 
 Dans **PowerShell** :
 
@@ -398,7 +694,7 @@ Ne pas supprimer le volume ni utiliser `docker compose down -v` dans ce test. La
 </details>
 
 <a id="dictionnaire"></a>
-## 7. Dictionnaire des 15 champs
+### 5.6 Dictionnaire des 15 champs
 
 Les **15 champs source** restent présents sous leurs noms d’origine, auxquels s’ajoute `_id` : un document de `sejours` contient donc 16 champs dans le modèle décrit.
 
@@ -422,7 +718,7 @@ Les **15 champs source** restent présents sous leurs noms d’origine, auxquels
 
 **Champ technique :** `_id` est une chaîne `healthcare_ligne_N`. La première ligne de données, après l’en-tête, donne `healthcare_ligne_2`.
 
-### Choix de conservation
+#### Choix de conservation
 
 - **55 500 lignes conservées**, dont les **534 occurrences supplémentaires de doublons exacts**.
 - **108 montants négatifs conservés**, faute de règle métier autorisant leur correction ou suppression. La devise n’est pas confirmée.
@@ -433,7 +729,7 @@ Les **15 champs source** restent présents sous leurs noms d’origine, auxquels
 La conversion et les types attendus n’équivalent pas à une validation clinique ou métier complète. Par exemple, la fonction actuelle ne vérifie pas une plage d’âge métier.
 
 <a id="droits"></a>
-## 8. Authentification et droits
+### 5.7 Authentification et droits
 
 | Compte | Base d’authentification | Rôle | Usage |
 | --- | --- | --- | --- |
@@ -443,7 +739,7 @@ La conversion et les types attendus n’équivalent pas à une validation cliniq
 
 Le rôle `readWrite` est large dans la base : il n’est pas limité à une seule collection ou à l’insertion.
 
-### Lecture autorisée et écriture refusée
+#### Lecture autorisée et écriture refusée
 
 Depuis **PowerShell**, se connecter avec le compte lecteur :
 
@@ -468,7 +764,7 @@ Résultats attendus : `55500` pour le comptage du fichier étudié et **`Unautho
 
 Quitter mongosh avec `exit` avant de reprendre des commandes PowerShell.
 
-### Secrets et portée de la sécurité
+#### Secrets et portée de la sécurité
 
 | Variable requise par Compose | Compte associé |
 | --- | --- |
@@ -481,7 +777,7 @@ Les secrets sont saisis à l’exécution. Aucun mot de passe ne doit être comm
 Le port publié est lié à `127.0.0.1`. **TLS n’est pas configuré** dans le laboratoire décrit : authentification et chiffrement des échanges sont deux sujets distincts.
 
 <a id="export"></a>
-## 9. Export et réimport
+### 5.8 Export et réimport
 
 Ces scripts locaux utilisent l’instance authentifiée **27019**. Les comptes `lecture_app` et `migration_app` doivent déjà exister dans `migration_nosql`.
 
@@ -535,9 +831,9 @@ Réimportation fidèle : OK
 Le nom de collection change à chaque exécution. Ce réimport local ne démontre pas à lui seul une restauration après perte du stockage.
 
 <a id="tests"></a>
-## 10. Instance neuve et tests négatifs
+### 5.9 Instance neuve et tests négatifs
 
-### Une instance de test distincte
+#### Une instance de test distincte
 
 | Paramètre | Valeur |
 | --- | --- |
@@ -622,7 +918,7 @@ Les scripts CRUD, export et réimport gardent leur cible locale **27019** ; ils 
 
 </details>
 
-### Résultats consignés et portée des essais
+#### Résultats consignés et portée des essais
 
 | Essai | Résultat documenté | Portée |
 | --- | --- | --- |
@@ -634,8 +930,11 @@ Les scripts CRUD, export et réimport gardent leur cible locale **27019** ; ils 
 
 Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes dans le dépôt. Leur résultat documenté n’est pas une couverture exhaustive de tous les cas invalides.
 
+<a id="bilan"></a>
+## 6. Bilan, limites et perspectives
+
 <a id="resultats"></a>
-## 11. Résultats et preuves
+### 6.1 Résultats et preuves
 
 | Indicateur | Résultat consigné | Interprétation |
 | --- | --- | --- |
@@ -653,7 +952,8 @@ Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes da
 
 Les résultats ci-dessus reprennent les exécutions déjà consignées dans le projet. Les programmes produisent leurs sorties à la demande ; aucun tableau de bord ou badge de CI ne recalcule automatiquement ces valeurs dans ce README.
 
-### Traçabilité des fonctions
+<a id="tracabilite"></a>
+#### Traçabilité des fonctions
 
 | Besoin / contrainte | Tâches | Preuve associée |
 | --- | --- | --- |
@@ -667,7 +967,7 @@ Les résultats ci-dessus reprennent les exécutions déjà consignées dans le p
 | A8 · Diagnostic | Transversal | Chemins, interpréteurs, ports, erreurs d’éditeur et connexions à contrôler. |
 
 <a id="limites"></a>
-## 12. Limites et évolutions
+### 6.2 Limites et évolutions
 
 | Sujet | Limite actuelle | Travail complémentaire |
 | --- | --- | --- |
@@ -681,7 +981,8 @@ Les résultats ci-dessus reprennent les exécutions déjà consignées dans le p
 | Scalabilité | Une instance MongoDB locale. | Étudier les besoins avant réplication ou sharding ; Docker seul n’en démontre pas la mise en place. |
 | Installation neuve | Configuration de test isolée validée ; lancement principal validé sur volume existant. | Répéter le parcours principal définitif sur une instance vierge isolée. |
 
-### Perspective AWS
+<a id="etude-aws"></a>
+#### Perspective AWS
 
 La mission demande des **recherches**, sans déploiement cloud à réaliser dans cette étape. Cette étude est à discuter avec le mentor et n’est pas évaluée comme un déploiement dans le cadre décrit.
 
@@ -697,9 +998,9 @@ Les coûts dépendent notamment de la région, du calcul, du stockage, des I/O, 
 Sources officielles pour poursuivre l’étude : [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html), [différences DocumentDB / MongoDB](https://docs.aws.amazon.com/documentdb/latest/devguide/functional-differences.html), [stockage des tâches ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using_data_volumes.html).
 
 <a id="remise"></a>
-## 13. Préparation de la remise
+### 6.3 Préparation de la remise
 
-### Versionnement
+#### Versionnement
 
 Avant un commit, examiner les différences et les fichiers effectivement suivis :
 
@@ -721,18 +1022,25 @@ git push origin main
 
 Adapter la branche si le travail est réalisé sur une branche dédiée. Ne pas ajouter le CSV, les exports ou des secrets. Le dépôt privé nécessite un accès autorisé pour l’évaluateur.
 
-### Livrables et soutenance
+#### Livrables et soutenance
 
 - [ ] Lien GitHub des scripts accessible à l’évaluateur.
 - [ ] README à jour et cohérent avec les scripts de la révision retenue.
 - [ ] Copie du fichier Compose pour la remise, avec ses fichiers associés disponibles dans le dépôt.
-- [ ] Présentation : contexte, démarche, architecture, choix, preuves et limites.
+- [ ] Présentation de 12 diapositives, sans annexes : contexte, livrables, choix, modèle, architecture, workflow, accès, démonstration, résultats, AWS, bilan et questions.
 - [ ] Dossier ZIP et fichiers nommés selon les consignes OpenClassrooms.
 - [ ] Fiche officielle d’autoévaluation complétée et discutée avec le mentor.
 - [ ] Démonstration locale répétée ; présentation de 15 minutes visée, puis discussion et débrief.
 - [ ] Résultats réels de la nouvelle exécution relevés ; portée de chaque preuve expliquée.
 
 Le README décrit le fonctionnement et les résultats du laboratoire. La préparation de la remise et les conditions de production restent des étapes distinctes.
+
+#### Navigation pendant la soutenance
+
+Le PowerPoint conserve les schémas d’architecture et de workflow nécessaires à l’oral. Le détail des analyses, le planning, le coût et les preuves restent dans ce README. Les 12 diapositives principales visent 15 minutes, dont 5 minutes de démonstration. Pendant les 10 minutes de discussion, ouvrir directement les rubriques du sommaire ou les scripts concernés. Les 5 dernières minutes sont réservées au débrief.
+
+Les notes Speaker contiennent le discours et les commandes de démonstration. Le mode Présentateur et les animations doivent être essayés dans PowerPoint sur le poste de soutenance.
+
 
 <div align="center">
 
@@ -741,3 +1049,4 @@ Le README décrit le fonctionnement et les résultats du laboratoire. La prépar
 [Revenir au sommaire](#sommaire)
 
 </div>
+
