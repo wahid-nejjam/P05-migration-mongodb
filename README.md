@@ -38,8 +38,8 @@ La première commande demande les secrets de lancement ; la seconde demande celu
 | --- | --- |
 | [1. Contexte et cahier des charges](#cahier-des-charges) | Périmètre, livrables, exigences et recette. |
 | [2. Analyse fonctionnelle](#analyse-fonctionnelle) | Bête à cornes, pieuvre, hiérarchisation, SADT et FAST A1 à A8. |
-| [3. Planning prévisionnel](#planning) | Charges, dépendances et portée du chemin critique. |
-| [4. Coût prévisionnel de l’étude](#cout) | Hypothèses et valorisation par lot. |
+| [3. Planning prévisionnel](#planning) | 40 h de formation + 40 h personnelles, comparées à un professionnel. |
+| [4. Coût prévisionnel de l’étude](#cout) | Comparaison des charges et valorisation par lot. |
 | [5. Travaux et exécutions](#travaux) | [Workflow](#workflow), [architecture](#architecture), [fichiers](#fichiers), [installation](#installation), [commandes](#executions), [dictionnaire](#dictionnaire), [droits](#droits), [export](#export), [tests](#tests). |
 | [6. Bilan et perspectives](#bilan) | [Résultats](#resultats), [traçabilité](#tracabilite), [limites](#limites), [AWS](#etude-aws) et [remise](#remise). |
 
@@ -302,55 +302,75 @@ Le journal historique comprend 68 pages et 62 sections. Il conserve aussi d’an
 Le journal est une pièce de travail conservée séparément, pas un fichier annoncé comme présent dans ce dépôt. La correspondance entre FP, FC, tâches et preuves figure aussi dans le [bilan de traçabilité](#tracabilite).
 
 <a id="planning"></a>
-## 3. Planning prévisionnel
+## 3. Planning prévisionnel : étudiant et professionnel
 
-### 3.1 Hypothèses de charge
+### 3.1 Deux scénarios pour le même projet
 
-**Scénario prévisionnel de référence : 80 heures**, réparties par hypothèse en 40 heures supervisées et 40 heures personnelles. Ce budget reprend l’estimation du support de préparation ; il ne constitue pas un relevé du temps réellement passé. La fenêtre du 10 au 25 novembre 2026 était une hypothèse initiale, sans valeur de suivi réel.
+Le scénario étudiant comprend **40 h de formation allouées au projet et 40 h de travail personnel**, soit **80 h**. Les 40 h de formation ne désignent pas 40 h d’entretien individuel avec le mentor. Leur répartition par lot ci-dessous est prévisionnelle, pas un relevé d’activité.
 
-| Lot | Travaux prévus | Prédécesseur logique | Charge estimée | Sortie attendue |
-| --- | --- | --- | ---: | --- |
-| P1 | Cadrage, cahier des charges, analyse fonctionnelle et profilage | — | 15 h | Besoin, exigences et source caractérisés. |
-| P2 | Migration Python et environnement Docker | P1 | 24 h | Chargement et environnement reproductibles. |
-| P3 | Tests, contrôles et documentation technique | P2 | 19 h | Comparaisons, droits et procédures documentés. |
-| P4 | Recherches AWS | P1 | 7 h | Comparaison documentaire et limites. |
-| P5 | Support, remise et répétition | P3 et P4 | 15 h | Livrables cohérents et oral répété. |
-| | **Total** | | **80 h** | |
+Le scénario professionnel retient **35 h, soit 5 journées de 7 h**, pour une personne maîtrisant déjà Python, MongoDB, Docker et Git. Cette estimation de travail est propre au périmètre de ce projet ; elle ne constitue ni une durée observée, ni une norme du métier, ni un devis ferme. Elle suppose un environnement disponible et un CSV accessible, sans règle métier nouvelle ni incident majeur.
 
-### 3.2 Dépendances et chemin critique
+Les deux scénarios couvrent le même résultat : cahier des charges et analyse fonctionnelle, migration locale, conteneurisation, contrôles, rôles, CRUD, index, export / réimport, documentation, étude AWS et présentation. Le temps étudiant comprend l’apprentissage, la recherche de solutions et les corrections nécessaires à la progression. Le professionnel mobilise des pratiques déjà acquises ; les contrôles et livrables restent exigés.
 
-```mermaid
-flowchart TD
-    P1["P1 : cadrage et profilage, 15 h"] --> P2["P2 : migration et Docker, 24 h"]
-    P1 --> P4["P4 : étude AWS, 7 h"]
-    P2 --> P3["P3 : tests et documentation, 19 h"]
-    P3 --> P5["P5 : support et répétition, 15 h"]
-    P4 --> P5
-```
+### 3.2 Répartition prévisionnelle par lot
 
-Le chemin logique **P1–P2–P3–P5 totalise 73 h**, si P4 peut progresser en parallèle sans contrainte de ressources. La charge globale reste **80 h**. Pour une personne réalisant seule toutes les tâches, il faut planifier ces 80 h selon ses disponibilités : les 73 h ne sont ni une durée calendaire garantie ni un temps d’exécution mesuré. Aucun Gantt de réalisation n’est déduit du journal.
+| Lot | Travaux | Formation | Personnel | Total étudiant | Professionnel | Écart de charge |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| P1 | Cadrage, cahier des charges, analyse fonctionnelle et profilage | 8 h | 7 h | 15 h | 5 h | 10 h |
+| P2 | Migration Python et environnement Docker | 12 h | 12 h | 24 h | 11 h | 13 h |
+| P3 | Tests, contrôles et documentation technique | 10 h | 9 h | 19 h | 10 h | 9 h |
+| P4 | Recherches AWS | 3 h | 4 h | 7 h | 3 h | 4 h |
+| P5 | Support, remise et répétition | 7 h | 8 h | 15 h | 6 h | 9 h |
+| **Total** | | **40 h** | **40 h** | **80 h** | **35 h** | **45 h** |
+
+Le professionnel consacre notamment 10 h aux contrôles et à la documentation : la réduction de charge ne repose pas sur leur suppression. Les 45 h d’écart expriment la différence entre ces deux estimations ; elles ne mesurent pas une performance réelle ni une économie constatée.
+
+### 3.3 Ordonnancement comparatif, pour une personne
+
+Le planning de référence séquence les lots **P1, P2, P3, P4, puis P5**. L’étude AWS pourrait être déplacée après le cadrage, mais une personne ne réalise pas simultanément deux heures de travail différentes. Le planning ci-dessous réserve donc toute la charge, sans chevauchement artificiel.
+
+| Lot | Créneau étudiant, en heures de travail cumulées | Créneau professionnel, en heures de travail cumulées | Jalon de fin |
+| --- | --- | --- | --- |
+| P1 | h 0 à h 15 | h 0 à h 5 | Besoin, exigences et source caractérisés. |
+| P2 | h 15 à h 39 | h 5 à h 16 | Migration et environnement disponibles. |
+| P3 | h 39 à h 58 | h 16 à h 26 | Tests et procédures documentés. |
+| P4 | h 58 à h 65 | h 26 à h 29 | Comparaison AWS rédigée. |
+| P5 | h 65 à h 80 | h 29 à h 35 | Livrables vérifiés et présentation répétée. |
+
+À capacité identique de **7 h par jour**, cela représente **11,43 journées de travail étudiant** (12 jours ouvrés entamés) contre **5 journées professionnelles**. Ce sont des équivalents de charge. La durée calendaire de la formation dépend de la répartition effective des 40 h de formation et des 40 h personnelles, des autres activités et des rendez-vous de mentorat. Aucune date de début ou de fin n’est déduite sans ces disponibilités.
+
+Le précédent chemin logique de 73 h supposait une branche AWS en parallèle. Il ne représente pas la durée du planning étudiant à une seule ressource : **la référence retenue ici est 80 h étudiant contre 35 h professionnel**. Les temps réellement passés n’ayant pas été chronométrés, aucun suivi prévu/réalisé n’est calculé.
 
 <a id="cout"></a>
-## 4. Coût prévisionnel de l’étude
+## 4. Coût prévisionnel : comparaison à un professionnel
 
-### 4.1 Base de calcul
+### 4.1 Hypothèse de valorisation
 
-La valorisation indicative retient **700 € HT par journée de 7 h**, soit **100 € HT/h**. C’est une hypothèse de comparaison, pas une facture ni un coût réellement engagé. Le périmètre couvre le travail de cadrage, de développement, de contrôle et de préparation de la remise.
+Le tarif de référence retenu pour la comparaison est **700 € HT par journée de 7 h**, soit **100 € HT/h**. Il s’agit d’une hypothèse de calcul, pas d’un tarif de marché vérifié ni d’une facture. Le coût d’une prestation professionnelle est estimé sur ses **35 h**, et non sur les 80 h du parcours étudiant.
 
-| Lot | Charge | Tarif horaire hypothétique | Valorisation HT |
-| --- | ---: | ---: | ---: |
-| P1 · Cadrage et profilage | 15 h | 100 € | 1 500 € |
-| P2 · Migration et Docker | 24 h | 100 € | 2 400 € |
-| P3 · Tests et documentation | 19 h | 100 € | 1 900 € |
-| P4 · Étude AWS | 7 h | 100 € | 700 € |
-| P5 · Support et répétition | 15 h | 100 € | 1 500 € |
-| **Total** | **80 h** | | **8 000 € HT** |
+| Lot | Étudiant, 40 h + 40 h | Valorisation théorique des heures étudiantes à 100 €/h | Professionnel | Prestation professionnelle estimée à 100 € HT/h |
+| --- | ---: | ---: | ---: | ---: |
+| P1 · Cadrage et profilage | 15 h | 1 500 € | 5 h | 500 € HT |
+| P2 · Migration et Docker | 24 h | 2 400 € | 11 h | 1 100 € HT |
+| P3 · Tests et documentation | 19 h | 1 900 € | 10 h | 1 000 € HT |
+| P4 · Étude AWS | 7 h | 700 € | 3 h | 300 € HT |
+| P5 · Support et répétition | 15 h | 1 500 € | 6 h | 600 € HT |
+| **Total** | **80 h** | **8 000 €** | **35 h** | **3 500 € HT** |
 
-**Calcul :** 80 h × (700 € / 7 h) = 8 000 € HT. Les heures personnelles sont comprises dans cette valorisation du travail total ; elles ne s’ajoutent pas une seconde fois.
+La colonne étudiant donne uniquement une **équivalence de valeur du temps au même taux**. Les 8 000 € ne sont ni des frais de formation, ni une rémunération étudiante, ni un montant facturable au client. Ils comprennent déjà les 40 h personnelles. La prestation professionnelle indicative vaut **5 jours × 700 € HT = 3 500 € HT**.
 
-### 4.2 Limites du chiffrage
+### 4.2 Lecture des écarts et limites
 
-Le montant exclut l’infrastructure, les licences éventuelles, les frais et tout déploiement AWS. Les travaux futurs de TLS, de sauvegarde indépendante, de reprise après incident et de tests de charge nécessitent un cadrage et un chiffrage complémentaires. Aucun montant TTC ni tarif cloud n’est déduit sans hypothèse adaptée. Les temps réellement passés n’ayant pas été chronométrés, aucun écart budgétaire prévu/réalisé n’est calculé.
+| Indicateur prévisionnel | Comparaison |
+| --- | --- |
+| Charge totale | 80 h étudiant contre 35 h professionnel. |
+| Écart de charge | 45 h, soit 56,25 % de moins dans le scénario professionnel estimé. |
+| Rapport de charges | 80 / 35 = 2,29 environ ; ce rapport ne mesure pas une productivité constatée. |
+| Valorisation au même taux | 8 000 € théoriques pour le temps étudiant contre 3 500 € HT pour la prestation professionnelle estimée. |
+| Différence arithmétique | 4 500 € au taux commun ; aucune économie financière réelle démontrée. |
+
+Les montants excluent l’infrastructure, les licences éventuelles, les frais et tout déploiement AWS. Les travaux futurs de TLS, de sauvegarde indépendante, de reprise après incident et de tests de charge demandent un chiffrage complémentaire. L’étude AWS reste documentaire dans les deux scénarios. Aucun montant TTC, coût réel de formation ni prix cloud n’est calculé. Une estimation professionnelle engageante nécessiterait de confirmer les exigences, l’environnement et les conditions de recette.
+
 
 <a id="travaux"></a>
 ## 5. Travaux réalisés et procédures d’exécution
