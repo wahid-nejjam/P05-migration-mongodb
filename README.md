@@ -4,6 +4,8 @@
 
 ### Maintenez et documentez un système de stockage des données sécurisé et performant
 
+![Data et DevOps : migration CSV vers MongoDB, Python, MongoDB, Docker, Git et perspective AWS](docs/visuels/banniere-data-devops.webp)
+
 **NEJJAM Wahid** · Data Engineering · OpenClassrooms
 
 **Cahier des charges · Analyse fonctionnelle · Planning · Coût · Réalisation**
@@ -12,6 +14,8 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-8.0-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-Lancement-17364D?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-Versionnement-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS étude](https://img.shields.io/badge/AWS-%C3%89tude_documentaire-FF9900?style=for-the-badge)
 
 **Valider la source · Migrer les séjours · Prouver la fidélité · Maîtriser les accès**
 
