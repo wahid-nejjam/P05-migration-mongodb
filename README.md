@@ -91,7 +91,11 @@ La recette distingue le résultat attendu, la preuve consignée et le résultat 
 <a id="analyse-fonctionnelle"></a>
 ## 2. Analyse fonctionnelle
 
+> Les schémas conservent la présentation visuelle du PowerPoint. Cliquer sur un schéma pour l’ouvrir en grand format. Les tableaux associés restent disponibles pour la lecture et la recherche.
+
 ### 2.1 Bête à cornes : expression du besoin
+
+[![Bête à cornes du projet : mammouth, bénéficiaires, données et finalité](docs/visuels/bete-a-cornes.webp)](docs/visuels/bete-a-cornes.webp)
 
 | Question | Réponse |
 | --- | --- |
@@ -101,17 +105,7 @@ La recette distingue le résultat attendu, la preuve consignée et le résultat 
 
 ### 2.2 Pieuvre : interactions et fonctions de service
 
-```mermaid
-flowchart TD
-    CSV["CSV source"] ---|FP1| S["Système de migration des séjours"]
-    S ---|FP1 et FP2| DB["Données MongoDB"]
-    U["Boris et équipe data"] ---|FP2| S
-    Q["Règles qualité"] ---|FC1| S
-    A["Droits d’accès"] ---|FC2| S
-    D["Environnement Docker"] ---|FC3| S
-    G["Documentation et Git"] ---|FC4| S
-    C["Environnement cloud à étudier"] ---|FC5| S
-```
+[![Diagramme de pieuvre : FP1 et FP2 en bleu, contraintes FC1 à FC5 en vert](docs/visuels/pieuvre.webp)](docs/visuels/pieuvre.webp)
 
 Les traits représentent les interactions, pas l’ordre d’exécution. **FP1** relie le CSV aux données MongoDB à travers le système. **FP2** relie les données MongoDB à Boris et à l’équipe data. Les **FC** expriment les contraintes imposées au système.
 
@@ -125,7 +119,11 @@ Les traits représentent les interactions, pas l’ordre d’exécution. **FP1**
 | FC4 | Documenter, versionner et reproduire l’exécution. |
 | FC5 | Étudier la compatibilité, le coût et l’exploitation des options cloud. |
 
+[![Contraintes FC1 à FC5 et critères de validation](docs/visuels/contraintes.webp)](docs/visuels/contraintes.webp)
+
 ### 2.3 Hiérarchisation proposée, pondération de 1 à 3
+
+[![Matrice de hiérarchisation des fonctions, pondération de 1 à 3](docs/visuels/hierarchisation-matrice.webp)](docs/visuels/hierarchisation-matrice.webp)
 
 Chaque paire indique la fonction privilégiée et l’intensité de la préférence : **1 légère, 2 nette, 3 forte**. Cette pondération est une proposition d’analyse, à discuter avec Boris. Une contrainte reste obligatoire même si elle obtient zéro point.
 
@@ -137,6 +135,8 @@ Chaque paire indique la fonction privilégiée et l’intensité de la préfére
 | FC2 | — | — | — | FC2 · 2 | FC2 · 3 | FC2 · 3 |
 | FC3 | — | — | — | — | FC3 · 1 | FC3 · 2 |
 | FC4 | — | — | — | — | — | FC4 · 1 |
+
+[![Classement des fonctions et graphique des points, total 42 points](docs/visuels/hierarchisation-classement.webp)](docs/visuels/hierarchisation-classement.webp)
 
 | Rang | Fonction | Points | Part du total |
 | --- | --- | ---: | ---: |
@@ -151,17 +151,13 @@ Chaque paire indique la fonction privilégiée et l’intensité de la préfére
 
 ### 2.4 SADT : vue globale A0
 
-```mermaid
-flowchart TD
-    C["Contrôles : qualité, types, droits et critères de recette"] --> A0["A0 : migrer et rendre exploitables les séjours"]
-    E["Entrée : CSV, 15 colonnes et 55 500 lignes"] --> A0
-    M["Moyens : Python, MongoDB, Docker, scripts, PowerShell et opérateur"] --> A0
-    A0 --> S["Sorties : documents BSON, résultats de contrôle et exports typés"]
-```
+[![SADT A0 avec entrées, contrôles, moyens et sorties](docs/visuels/sadt.webp)](docs/visuels/sadt.webp)
 
 L’étude documentaire AWS relève de FC5 et accompagne la mission. Elle n’est pas une étape du traitement local A0. Le diagramme distingue les données transformées, les règles qui encadrent la transformation et les moyens employés.
 
 ### 2.5 FAST général : du besoin aux moyens
+
+[![FAST général : FP1 et FP2, fonctions techniques A1 à A7 et solutions](docs/visuels/fast-general.webp)](docs/visuels/fast-general.webp)
 
 Le FAST se lit du **but** vers les fonctions techniques en demandant « Comment ? », et en sens inverse en demandant « Dans quel but ? ». Il complète le [workflow chronologique](#workflow).
 
@@ -178,10 +174,12 @@ Le FAST se lit du **but** vers les fonctions techniques en demandant « Comment 
 
 ### 2.6 FAST détaillés A1 à A8
 
-Les tableaux suivants conservent le détail fonctionnel auparavant placé en réserve dans le diaporama. Les résultats historiques sont regroupés dans le [bilan](#resultats), avec leurs limites.
+Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les résultats historiques sont regroupés dans le [bilan](#resultats), avec leurs limites.
 
 <details>
 <summary><strong>A1 · Préparer et valider les données</strong></summary>
+
+[![FAST A1 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a1.webp)](docs/visuels/fast-a1.webp)
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -196,6 +194,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 <details>
 <summary><strong>A2 · Convertir et migrer fidèlement</strong></summary>
 
+[![FAST A2 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a2.webp)](docs/visuels/fast-a2.webp)
+
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
 | FT2.1 Structurer le traitement | main, convertir_ligne ; Garde __name__ |
@@ -208,6 +208,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 
 <details>
 <summary><strong>A3 · Prouver la fidélité et les types</strong></summary>
+
+[![FAST A3 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a3.webp)](docs/visuels/fast-a3.webp)
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -222,6 +224,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 <details>
 <summary><strong>A4 · Maîtriser les accès à MongoDB</strong></summary>
 
+[![FAST A4 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a4.webp)](docs/visuels/fast-a4.webp)
+
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
 | FT4.1 Séparer les responsabilités | Administrateur dans admin ; Applications dans la base |
@@ -234,6 +238,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 
 <details>
 <summary><strong>A5 · Reproduire et conserver l’exécution</strong></summary>
+
+[![FAST A5 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a5.webp)](docs/visuels/fast-a5.webp)
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -248,6 +254,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 <details>
 <summary><strong>A6 · Exploiter, indexer et restituer</strong></summary>
 
+[![FAST A6 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a6.webp)](docs/visuels/fast-a6.webp)
+
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
 | FT6.1 Manipuler un document de test | Créer, lire, modifier ; Supprimer le document test |
@@ -261,6 +269,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 <details>
 <summary><strong>A7 · Documenter, tracer et transmettre</strong></summary>
 
+[![FAST A7 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a7.webp)](docs/visuels/fast-a7.webp)
+
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
 | FT7.1 Documenter les procédures | README : procédures ; Contrôles et limites |
@@ -273,6 +283,8 @@ Les tableaux suivants conservent le détail fonctionnel auparavant placé en ré
 
 <details>
 <summary><strong>A8 · Diagnostiquer et corriger les incidents</strong></summary>
+
+[![FAST A8 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a8.webp)](docs/visuels/fast-a8.webp)
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
