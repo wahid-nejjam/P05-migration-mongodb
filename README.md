@@ -1125,14 +1125,21 @@ Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes da
 
 <a id="dashboard"></a>
 <a id="resultats"></a>
-### 5.1 Tableau de bord et résultats
+### 5.1 Dashboard qualité et résultats
 
-[![Dashboard de la migration : volume, fidélité, types BSON, accès et travaux restant à préparer](docs/visuels/dashboard-migration.webp)](docs/visuels/dashboard-migration.webp)
+[![Dashboard qualité : fidélité, typage BSON, complétude, doublons et montants négatifs](docs/visuels/dashboard-migration.webp)](docs/visuels/dashboard-migration.webp)
 
-**Lecture des KPI :** 55 500 documents pour 55 500 lignes source, 0 document absent ou différent, 5 champs BSON conformes et droits d’accès testés. Les contrôles complémentaires portent sur le rejeu du même CSV inchangé, la persistance du volume et le réimport fidèle.
+**KPI qualité du fichier et du transfert :**
 
-**Portée :** synthèse statique des exécutions consignées les 20 et 21 novembre 2026. Les scripts rejouent les contrôles, mais le dashboard ne se met pas à jour automatiquement. Actualiser cette synthèse et la slide 13 avec les résultats observés après une nouvelle exécution. TLS, sauvegarde indépendante, restauration après incident et mesures de durée et de charge restent à préparer.
+- **Fidélité : 100 %** — (55 500 − 0) / 55 500 × 100. La comparaison complète ne trouve aucun document absent ou différent.
+- **Conformité BSON : 100 % sur les cinq champs contrôlés** — types attendus confirmés pour `Age`, `Room Number`, `Billing Amount`, `Date of Admission` et `Discharge Date`.
+- **Complétude technique : 100 %**, déduite de la validation réussie du CSV — 15 champs obligatoires renseignés sur 55 500 lignes, soit 832 500 valeurs obligatoires. La présence d’une valeur ne prouve pas sa plausibilité métier.
+- **Doublons exacts supplémentaires : 0,96 %** — 534 / 55 500 × 100, arrondi à deux décimales. Les occurrences sont conservées pour respecter la source.
+- **Montants négatifs : 0,19 %** — 108 / 55 500 × 100, arrondi à deux décimales. Ils restent conservés et signalés.
 
+**Interprétation :** les trois premiers taux décrivent la conformité technique contrôlée. Les doublons et montants négatifs sont des points de vigilance ; ils ne constituent pas automatiquement des erreurs et aucune correction métier arbitraire n’est appliquée. Les droits, le rejeu, la persistance du volume et le réimport sont des statuts de contrôle complémentaires. Ces résultats ne prouvent pas l’exactitude médicale des données.
+
+**Portée :** synthèse statique des essais consignés les 20 et 21 novembre 2026. Après un rejeu des scripts, actualiser le dashboard et la slide 13 avec les résultats observés. La durée, le débit et la latence restent à mesurer. TLS, sauvegarde indépendante, restauration après incident et tests de charge restent à préparer.
 
 [![5.1 Résultats et preuves](docs/visuels/tableau-29.svg)](docs/visuels/tableau-29.svg)
 
