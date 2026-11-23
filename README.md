@@ -60,7 +60,7 @@ La première commande demande les secrets de lancement ; la seconde demande celu
 
 </details>
 
-[Besoin](#cahier-des-charges) · [Analyse fonctionnelle](#analyse-fonctionnelle) · [Planning et coûts](#planning) · [Travaux](#travaux) · [Bilan](#bilan)
+[Besoin](#cahier-des-charges) · [Analyse fonctionnelle](#analyse-fonctionnelle) · [Planning et coûts](#planning) · [Travaux](#travaux) · [Bilan](#bilan) · [Dashboard](#dashboard)
 
 <a id="besoin"></a>
 <a id="cahier-des-charges"></a>
@@ -1123,8 +1123,16 @@ Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes da
 <a id="bilan"></a>
 ## 5. Bilan, limites et perspectives
 
+<a id="dashboard"></a>
 <a id="resultats"></a>
-### 5.1 Résultats et preuves
+### 5.1 Tableau de bord et résultats
+
+[![Dashboard de la migration : volume, fidélité, types BSON, accès et travaux restant à préparer](docs/visuels/dashboard-migration.webp)](docs/visuels/dashboard-migration.webp)
+
+**Lecture des KPI :** 55 500 documents pour 55 500 lignes source, 0 document absent ou différent, 5 champs BSON conformes et droits d’accès testés. Les contrôles complémentaires portent sur le rejeu du même CSV inchangé, la persistance du volume et le réimport fidèle.
+
+**Portée :** synthèse statique des exécutions consignées les 20 et 21 novembre 2026. Les scripts rejouent les contrôles, mais le dashboard ne se met pas à jour automatiquement. Actualiser cette synthèse et la slide 13 avec les résultats observés après une nouvelle exécution. TLS, sauvegarde indépendante, restauration après incident et mesures de durée et de charge restent à préparer.
+
 
 [![5.1 Résultats et preuves](docs/visuels/tableau-29.svg)](docs/visuels/tableau-29.svg)
 
