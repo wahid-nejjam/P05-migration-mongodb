@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1275" height="1038" viewBox="0 0 1275.8000000000002 1038.0" role="img">
+<title>5.1 Résultats et preuves</title>
+<rect width="1275.8000000000002" height="1038.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="1038.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">5.1 Résultats et preuves</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1211.8000000000002" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Indicateur</text>
+<path d="M 355.70000000000005 100 v 58.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Résultat consigné</text>
+<path d="M 754.1000000000001 100 v 58.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Interprétation</text>
+<rect x="32" y="158.0" width="1211.8000000000002" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Lignes source / documents</text>
+<path d="M 355.70000000000005 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 / 55 500</text>
+<path d="M 754.1000000000001 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Toutes les occurrences sont conservées.</text>
+<rect x="32" y="216.0" width="1211.8000000000002" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Occurrences supplémentaires</text>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">de doublons</text>
+<path d="M 355.70000000000005 216.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">534</text>
+<path d="M 754.1000000000001 216.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Signalées et conservées.</text>
+<rect x="32" y="302.0" width="1211.8000000000002" height="86.0" fill="#DCECF7"/>
+<path d="M 32 302.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="326.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Montants négatifs</text>
+<path d="M 355.70000000000005 302.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="326.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">108</text>
+<path d="M 754.1000000000001 302.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="326.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Conservés sans correction métier</text>
+<text x="768.1000000000001" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">arbitraire.</text>
+<rect x="32" y="388.0" width="1211.8000000000002" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparaison complète</text>
+<path d="M 355.70000000000005 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">0 document absent ou différent</text>
+<path d="M 754.1000000000001 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Fidélité au document produit par</text>
+<text x="768.1000000000001" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">convertir_ligne.</text>
+<rect x="32" y="474.0" width="1211.8000000000002" height="58.0" fill="#DCECF7"/>
+<path d="M 32 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Types BSON contrôlés</text>
+<path d="M 355.70000000000005 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">5 champs conformes</text>
+<path d="M 754.1000000000001 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Deux entiers, un decimal et deux dates.</text>
+<rect x="32" y="532.0" width="1211.8000000000002" height="58.0" fill="#CCEDE2"/>
+<path d="M 32 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">Rejeu du même CSV</text>
+<path d="M 355.70000000000005 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">Total stable</text>
+<path d="M 754.1000000000001 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">Fichier inchangé uniquement.</text>
+<rect x="32" y="590.0" width="1211.8000000000002" height="86.0" fill="#DCECF7"/>
+<path d="M 32 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Persistance</text>
+<path d="M 355.70000000000005 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Données retrouvées après</text>
+<text x="369.70000000000005" y="642.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">recréation du conteneur</text>
+<path d="M 754.1000000000001 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Volume conservé ; pas de preuve de</text>
+<text x="768.1000000000001" y="642.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">sauvegarde indépendante.</text>
+<rect x="32" y="676.0" width="1211.8000000000002" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 676.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Droits</text>
+<path d="M 355.70000000000005 676.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Lecture autorisée ; écriture</text>
+<text x="369.70000000000005" y="728.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">lecteur refusée</text>
+<path d="M 754.1000000000001 676.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Séparation read / readWrite testée.</text>
+<rect x="32" y="762.0" width="1211.8000000000002" height="58.0" fill="#DCECF7"/>
+<path d="M 32 762.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="786.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Export / réimport</text>
+<path d="M 355.70000000000005 762.0 v 58.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="786.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 documents ; 0 écart</text>
+<path d="M 754.1000000000001 762.0 v 58.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="786.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Copie distincte et types conservés.</text>
+<rect x="32" y="820.0" width="1211.8000000000002" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 820.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="844.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Indexation</text>
+<path d="M 355.70000000000005 820.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="844.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 puis 1 document examiné</text>
+<path d="M 754.1000000000001 820.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="844.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Recherche exacte testée, pas une mesure de</text>
+<text x="768.1000000000001" y="872.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">temps.</text>
+<rect x="32" y="906.0" width="1211.8000000000002" height="86.0" fill="#DCECF7"/>
+<path d="M 32 906.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="930.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Lancement principal, 21/11</text>
+<path d="M 355.70000000000005 906.0 v 86.0" stroke="#BDD5E4"/>
+<text x="369.70000000000005" y="930.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">demarrer.ps1 exécuté avec succès</text>
+<path d="M 754.1000000000001 906.0 v 86.0" stroke="#BDD5E4"/>
+<text x="768.1000000000001" y="930.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Volume principal existant ; contrôle du</text>
+<text x="768.1000000000001" y="958.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">nombre OK.</text>
+</svg>

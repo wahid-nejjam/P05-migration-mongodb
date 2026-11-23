@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="561" viewBox="0 0 1100 561.8" role="img">
+<title>2.3 Hiérarchisation proposée, pondération de 1 à 3</title>
+<rect width="1100" height="561.8" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="561.8" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">2.3 Hiérarchisation proposée, pondération de 1 à 3</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="59.4" fill="#15364F"/>
+<path d="M 32 100 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">Fonction</text>
+<path d="M 180.0 100 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">FP2</text>
+<path d="M 328.0 100 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">FC1</text>
+<path d="M 476.0 100 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">FC2</text>
+<path d="M 624.0 100 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">FC3</text>
+<path d="M 772.0 100 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">FC4</text>
+<path d="M 920.0 100 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#EAF4FB">FC5</text>
+<rect x="32" y="159.4" width="1036" height="59.4" fill="#DCECF7"/>
+<path d="M 32 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1</text>
+<path d="M 180.0 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1 · 2</text>
+<path d="M 328.0 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1 · 2</text>
+<path d="M 476.0 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1 · 1</text>
+<path d="M 624.0 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1 · 3</text>
+<path d="M 772.0 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1 · 3</text>
+<path d="M 920.0 159.4 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="183.4" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP1 · 3</text>
+<rect x="32" y="218.8" width="1036" height="59.4" fill="#CFE2EF"/>
+<path d="M 32 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 180.0 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 328.0 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC1 · 1</text>
+<path d="M 476.0 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC2 · 2</text>
+<path d="M 624.0 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP2 · 1</text>
+<path d="M 772.0 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP2 · 2</text>
+<path d="M 920.0 218.8 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="242.8" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FP2 · 2</text>
+<rect x="32" y="278.2" width="1036" height="59.4" fill="#DCECF7"/>
+<path d="M 32 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC1</text>
+<path d="M 180.0 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 328.0 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 476.0 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC2 · 1</text>
+<path d="M 624.0 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC1 · 2</text>
+<path d="M 772.0 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC1 · 2</text>
+<path d="M 920.0 278.2 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="302.2" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC1 · 3</text>
+<rect x="32" y="337.59999999999997" width="1036" height="59.4" fill="#CFE2EF"/>
+<path d="M 32 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC2</text>
+<path d="M 180.0 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 328.0 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 476.0 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 624.0 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC2 · 2</text>
+<path d="M 772.0 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC2 · 3</text>
+<path d="M 920.0 337.59999999999997 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="361.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC2 · 3</text>
+<rect x="32" y="396.99999999999994" width="1036" height="59.4" fill="#DCECF7"/>
+<path d="M 32 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC3</text>
+<path d="M 180.0 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 328.0 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 476.0 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 624.0 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 772.0 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC3 · 1</text>
+<path d="M 920.0 396.99999999999994 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="420.99999999999994" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC3 · 2</text>
+<rect x="32" y="456.3999999999999" width="1036" height="59.4" fill="#CFE2EF"/>
+<path d="M 32 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC4</text>
+<path d="M 180.0 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="194.0" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 328.0 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="342.0" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 476.0 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="490.0" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 624.0 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="638.0" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 772.0 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="786.0" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">—</text>
+<path d="M 920.0 456.3999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="934.0" y="480.3999999999999" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#15364F">FC4 · 1</text>
+</svg>

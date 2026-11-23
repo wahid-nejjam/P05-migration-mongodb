@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1657" height="679" viewBox="0 0 1657.6000000000001 679.4" role="img">
+<title>3.1 Tableau unique de pilotage</title>
+<rect width="1657.6000000000001" height="679.4" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="679.4" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">3.1 Tableau unique de pilotage</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1593.6000000000001" height="118.19999999999999" fill="#15364F"/>
+<path d="M 32 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Lot et travaux</text>
+<path d="M 532.0 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="546.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Prédécesseur retenu</text>
+<path d="M 797.6 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="811.6" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Formation</text>
+<text x="811.6" y="153.4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB"></text>
+<path d="M 907.6 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="921.6" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Personnel</text>
+<text x="921.6" y="153.4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB"></text>
+<path d="M 1017.6 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="1031.6" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Total</text>
+<text x="1031.6" y="153.4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">étudiant</text>
+<path d="M 1133.8 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="1147.8" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Pro.</text>
+<text x="1147.8" y="153.4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB"></text>
+<path d="M 1243.8 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="1257.8" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Valeur théorique</text>
+<text x="1257.8" y="153.4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">étudiant</text>
+<path d="M 1451.3 100 v 118.19999999999999" stroke="#BDD5E4"/>
+<text x="1465.3" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">Coût</text>
+<text x="1465.3" y="153.4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">professionnel</text>
+<text x="1465.3" y="182.8" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#EAF4FB">HT</text>
+<rect x="32" y="218.2" width="1593.6000000000001" height="88.8" fill="#DCECF7"/>
+<path d="M 32 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="46" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P1 · Cadrage, cahier des charges, analyse</text>
+<text x="46" y="271.59999999999997" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">fonctionnelle et profilage</text>
+<path d="M 532.0 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="546.0" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">—</text>
+<path d="M 797.6 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="811.6" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">8 h</text>
+<path d="M 907.6 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="921.6" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">7 h</text>
+<path d="M 1017.6 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="1031.6" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">15 h</text>
+<path d="M 1133.8 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="1147.8" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">5 h</text>
+<path d="M 1243.8 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="1257.8" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">1 500 €</text>
+<path d="M 1451.3 218.2 v 88.8" stroke="#BDD5E4"/>
+<text x="1465.3" y="242.2" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">500 €</text>
+<rect x="32" y="307.0" width="1593.6000000000001" height="59.4" fill="#CFE2EF"/>
+<path d="M 32 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P2 · Migration Python et Docker</text>
+<path d="M 532.0 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="546.0" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P1</text>
+<path d="M 797.6 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="811.6" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">12 h</text>
+<path d="M 907.6 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="921.6" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">12 h</text>
+<path d="M 1017.6 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="1031.6" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">24 h</text>
+<path d="M 1133.8 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="1147.8" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">11 h</text>
+<path d="M 1243.8 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="1257.8" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">2 400 €</text>
+<path d="M 1451.3 307.0 v 59.4" stroke="#BDD5E4"/>
+<text x="1465.3" y="331.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">1 100 €</text>
+<rect x="32" y="366.4" width="1593.6000000000001" height="59.4" fill="#DCECF7"/>
+<path d="M 32 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P3 · Tests, contrôles et documentation</text>
+<path d="M 532.0 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="546.0" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P2</text>
+<path d="M 797.6 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="811.6" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">10 h</text>
+<path d="M 907.6 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="921.6" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">9 h</text>
+<path d="M 1017.6 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="1031.6" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">19 h</text>
+<path d="M 1133.8 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="1147.8" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">10 h</text>
+<path d="M 1243.8 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="1257.8" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">1 900 €</text>
+<path d="M 1451.3 366.4 v 59.4" stroke="#BDD5E4"/>
+<text x="1465.3" y="390.4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">1 000 €</text>
+<rect x="32" y="425.79999999999995" width="1593.6000000000001" height="88.8" fill="#CFE2EF"/>
+<path d="M 32 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="46" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P4 · Recherches AWS</text>
+<path d="M 532.0 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="546.0" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P3, ordre retenu à</text>
+<text x="546.0" y="479.19999999999993" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">une ressource</text>
+<path d="M 797.6 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="811.6" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">3 h</text>
+<path d="M 907.6 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="921.6" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">4 h</text>
+<path d="M 1017.6 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="1031.6" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">7 h</text>
+<path d="M 1133.8 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="1147.8" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">3 h</text>
+<path d="M 1243.8 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="1257.8" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">700 €</text>
+<path d="M 1451.3 425.79999999999995 v 88.8" stroke="#BDD5E4"/>
+<text x="1465.3" y="449.79999999999995" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">300 €</text>
+<rect x="32" y="514.5999999999999" width="1593.6000000000001" height="59.4" fill="#DCECF7"/>
+<path d="M 32 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P5 · Support, remise et répétition</text>
+<path d="M 532.0 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="546.0" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">P3 et P4</text>
+<path d="M 797.6 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="811.6" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">7 h</text>
+<path d="M 907.6 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="921.6" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">8 h</text>
+<path d="M 1017.6 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1031.6" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">15 h</text>
+<path d="M 1133.8 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1147.8" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">6 h</text>
+<path d="M 1243.8 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1257.8" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">1 500 €</text>
+<path d="M 1451.3 514.5999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1465.3" y="538.5999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#15364F">600 €</text>
+<rect x="32" y="573.9999999999999" width="1593.6000000000001" height="59.4" fill="#CCEDE2"/>
+<path d="M 32 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="46" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">TOTAL</text>
+<path d="M 532.0 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="546.0" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">P1–P2–P3–P4–P5</text>
+<path d="M 797.6 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="811.6" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">40 h</text>
+<path d="M 907.6 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="921.6" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">40 h</text>
+<path d="M 1017.6 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1031.6" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">80 h</text>
+<path d="M 1133.8 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1147.8" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">35 h</text>
+<path d="M 1243.8 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1257.8" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">8 000 €</text>
+<path d="M 1451.3 573.9999999999999 v 59.4" stroke="#BDD5E4"/>
+<text x="1465.3" y="597.9999999999999" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#15364F">3 500 € HT</text>
+</svg>

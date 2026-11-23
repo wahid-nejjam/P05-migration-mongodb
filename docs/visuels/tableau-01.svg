@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="262" viewBox="0 0 1100 262.0" role="img">
+<title>Maintenez et documentez un système de stockage des données sécurisé et performant</title>
+<rect width="1100" height="262.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="262.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">Maintenez et documentez un système de stockage des données sécurisé et performant</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Volume source</text>
+<path d="M 248.20185922974767 100 v 58.0" stroke="#BDD5E4"/>
+<text x="262.2018592297477" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Documents stockés</text>
+<path d="M 525.5298804780876 100 v 58.0" stroke="#BDD5E4"/>
+<text x="539.5298804780876" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Comparaison complète</text>
+<path d="M 851.7981407702523 100 v 58.0" stroke="#BDD5E4"/>
+<text x="865.7981407702523" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Champs source</text>
+<rect x="32" y="158.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 lignes</text>
+<path d="M 248.20185922974767 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="262.2018592297477" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 documents</text>
+<path d="M 525.5298804780876 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="539.5298804780876" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">0 écart</text>
+<path d="M 851.7981407702523 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="865.7981407702523" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">15 champs</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="610" viewBox="0 0 1100 610.0" role="img">
+<title>2.2 Pieuvre : interactions et fonctions de service</title>
+<rect width="1100" height="610.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="610.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">2.2 Pieuvre : interactions et fonctions de service</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Code</text>
+<path d="M 218.81967213114754 100 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Fonction ou contrainte</text>
+<rect x="32" y="158.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP1</text>
+<path d="M 218.81967213114754 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Migrer fidèlement les données du CSV vers MongoDB.</text>
+<rect x="32" y="216.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 218.81967213114754 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Permettre à Boris et à l’équipe data d’exploiter les données MongoDB.</text>
+<rect x="32" y="274.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC1</text>
+<path d="M 218.81967213114754 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Respecter les règles de qualité technique et contrôler les types.</text>
+<rect x="32" y="332.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC2</text>
+<path d="M 218.81967213114754 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Maîtriser les accès selon les responsabilités.</text>
+<rect x="32" y="390.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC3</text>
+<path d="M 218.81967213114754 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Assurer la portabilité de l’environnement et la persistance des données.</text>
+<rect x="32" y="448.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 448.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC4</text>
+<path d="M 218.81967213114754 448.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Documenter, versionner et reproduire l’exécution.</text>
+<rect x="32" y="506.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 506.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC5</text>
+<path d="M 218.81967213114754 506.0 v 58.0" stroke="#BDD5E4"/>
+<text x="232.81967213114754" y="530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Étudier la compatibilité, le coût et l’exploitation des options cloud.</text>
+</svg>

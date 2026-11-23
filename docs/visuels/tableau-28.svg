@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1445" height="606" viewBox="0 0 1445.8 606.0" role="img">
+<title>Résultats consignés et portée des essais</title>
+<rect width="1445.8" height="606.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="606.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">Résultats consignés et portée des essais</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1381.8" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Essai</text>
+<path d="M 413.8 100 v 58.0" stroke="#BDD5E4"/>
+<text x="427.8" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Résultat documenté</text>
+<path d="M 913.8 100 v 58.0" stroke="#BDD5E4"/>
+<text x="927.8" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Portée</text>
+<rect x="32" y="158.0" width="1381.8" height="86.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Création des comptes sur volume</text>
+<text x="46" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">neuf, 20/11</text>
+<path d="M 413.8 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="427.8" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Connexions et rôles confirmés</text>
+<path d="M 913.8 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="927.8" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Configuration isolée sur 27020.</text>
+<rect x="32" y="244.0" width="1381.8" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Lecture et refus d’écriture</text>
+<path d="M 413.8 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="427.8" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Lecture possible, Unauthorized pour le</text>
+<text x="427.8" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">lecteur</text>
+<path d="M 913.8 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="927.8" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Test sans ajout ni modification de document.</text>
+<rect x="32" y="330.0" width="1381.8" height="86.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Migration sur instance neuve</text>
+<path d="M 413.8 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="427.8" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 lignes et documents ; comparaison</text>
+<text x="427.8" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">sans écart ; types conformes</text>
+<path d="M 913.8 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="927.8" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Ne pas confondre avec un nouvel essai du</text>
+<text x="927.8" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">lanceur principal sur volume vierge.</text>
+<rect x="32" y="416.0" width="1381.8" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 416.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Source avec Age vide, 21/11</text>
+<path d="M 413.8 416.0 v 58.0" stroke="#BDD5E4"/>
+<text x="427.8" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">ValueError : Ligne 2 : champ vide : Age</text>
+<path d="M 913.8 416.0 v 58.0" stroke="#BDD5E4"/>
+<text x="927.8" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">CSV temporaire ; source d’origine conservée.</text>
+<rect x="32" y="474.0" width="1381.8" height="86.0" fill="#DCECF7"/>
+<path d="M 32 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Attente BSON Age=string</text>
+<text x="46" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">volontairement erronée</text>
+<path d="M 413.8 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="427.8" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">RuntimeError de types incorrects</text>
+<path d="M 913.8 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="927.8" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Copie du code en mémoire ; aucun document ni</text>
+<text x="927.8" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">fichier Python modifié.</text>
+</svg>

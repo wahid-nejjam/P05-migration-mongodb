@@ -17,9 +17,16 @@
 
 </div>
 
+[![Maintenez et documentez un système de stockage des données sécurisé et performant](docs/visuels/tableau-01.svg)](docs/visuels/tableau-01.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Volume source | Documents stockés | Comparaison complète | Champs source |
 | :---: | :---: | :---: | :---: |
 | **55 500 lignes** | **55 500 documents** | **0 écart** | **15 champs** |
+
+</details>
 
 > Résultats consignés lors des exécutions des **20 et 21 novembre 2026**. Les badges décrivent les technologies : ils ne représentent pas une exécution automatique de tests. Les commandes ci-dessous permettent de reproduire les opérations et de contrôler leurs nouveaux résultats.
 
@@ -34,14 +41,22 @@ La première commande demande les secrets de lancement ; la seconde demande celu
 
 ## Sommaire
 
+[![Sommaire du dossier projet](docs/visuels/tableau-02.svg)](docs/visuels/tableau-02.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Partie | Accès direct |
 | --- | --- |
 | [1. Contexte et cahier des charges](#cahier-des-charges) | Périmètre, livrables, exigences et recette. |
 | [2. Analyse fonctionnelle](#analyse-fonctionnelle) | Bête à cornes, pieuvre, hiérarchisation, SADT et FAST A1 à A8. |
-| [3. Planning prévisionnel](#planning) | 40 h de formation + 40 h personnelles, comparées à un professionnel. |
-| [4. Coût prévisionnel de l’étude](#cout) | Comparaison des charges et valorisation par lot. |
-| [5. Travaux et exécutions](#travaux) | [Workflow](#workflow), [architecture](#architecture), [fichiers](#fichiers), [installation](#installation), [commandes](#executions), [dictionnaire](#dictionnaire), [droits](#droits), [export](#export), [tests](#tests). |
-| [6. Bilan et perspectives](#bilan) | [Résultats](#resultats), [traçabilité](#tracabilite), [limites](#limites), [AWS](#etude-aws) et [remise](#remise). |
+| [3. Planning et coûts prévisionnels](#planning) | Tableau unique, histogrammes et chemin critique ; 40 + 40 h comparées au professionnel. |
+| [4. Travaux et exécutions](#travaux) | [Workflow](#workflow), [architecture](#architecture), [fichiers](#fichiers), [installation](#installation), [commandes](#executions), [dictionnaire](#dictionnaire), [droits](#droits), [export](#export), [tests](#tests). |
+| [5. Bilan et perspectives](#bilan) | [Résultats](#resultats), [traçabilité](#tracabilite), [limites](#limites), [AWS](#etude-aws) et [remise](#remise). |
+
+</details>
+
+[Besoin](#cahier-des-charges) · [Analyse fonctionnelle](#analyse-fonctionnelle) · [Planning et coûts](#planning) · [Travaux](#travaux) · [Bilan](#bilan)
 
 <a id="besoin"></a>
 <a id="cahier-des-charges"></a>
@@ -55,6 +70,11 @@ Ce cahier des charges reformule la mission et précise la recette du prototype. 
 
 ### 1.2 Périmètre, acteurs et livrables
 
+[![1.2 Périmètre, acteurs et livrables](docs/visuels/tableau-03.svg)](docs/visuels/tableau-03.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Élément | Définition |
 | --- | --- |
 | Demandeur et relecteur | Boris, chef de projet DataSoluTech, avant présentation au client. |
@@ -67,9 +87,16 @@ Ce cahier des charges reformule la mission et précise la recette du prototype. 
 | Étude documentaire | Comparaison des options AWS, sans déploiement réalisé. |
 | Travaux complémentaires | TLS, sauvegarde indépendante, reprise après incident et tests de charge. |
 
+</details>
+
 **Livrables exigés :** lien du dépôt GitHub des scripts, README détaillé, fichier `docker-compose.yml` et présentation. Le dépôt contient les fichiers nécessaires au fonctionnement de Compose. L’accès au dépôt privé doit être accordé à l’évaluateur.
 
 ### 1.3 Exigences et recette
+
+[![1.3 Exigences et recette](docs/visuels/tableau-04.svg)](docs/visuels/tableau-04.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Réf. | Exigence | Critère de validation | Moyen de preuve / portée |
 | --- | --- | --- | --- |
@@ -84,6 +111,8 @@ Ce cahier des charges reformule la mission et précise la recette du prototype. 
 | E09 / FC5 | Étudier les options AWS | Expliquer le rôle, les avantages et les limites de S3, ECS, DocumentDB et RDS | [Étude AWS](#etude-aws). Corriger la formulation « RDS pour MongoDB ». |
 | E10 | Préparer la soutenance | Contexte, choix, schémas, architecture et démonstration locale en 15 minutes | Support principal, puis 10 minutes de discussion et 5 de débrief. |
 
+</details>
+
 ### 1.4 Règles de décision
 
 La recette distingue le résultat attendu, la preuve consignée et le résultat d’une nouvelle exécution. Les 534 occurrences supplémentaires de doublons et les 108 montants négatifs restent conservés, faute de règle métier autorisant leur suppression. Aucun seuil de latence, débit, disponibilité ou budget cloud n’a été fixé : ces sujets restent à cadrer, sans résultat de performance inventé.
@@ -97,17 +126,29 @@ La recette distingue le résultat attendu, la preuve consignée et le résultat 
 
 [![Bête à cornes du projet : mammouth, bénéficiaires, données et finalité](docs/visuels/bete-a-cornes.webp)](docs/visuels/bete-a-cornes.webp)
 
+[![2.1 Bête à cornes : expression du besoin](docs/visuels/tableau-05.svg)](docs/visuels/tableau-05.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Question | Réponse |
 | --- | --- |
 | À qui le système rend-il service ? | À Boris et à l’équipe data de DataSoluTech, pour préparer la réponse au client. |
 | Sur quoi agit-il ? | Sur les données de séjours contenues dans le CSV et leur représentation dans MongoDB. |
 | Dans quel but ? | Migrer fidèlement les séjours et permettre leur exploitation avec des accès maîtrisés et une procédure reproductible. |
 
+</details>
+
 ### 2.2 Pieuvre : interactions et fonctions de service
 
 [![Diagramme de pieuvre : FP1 et FP2 en bleu, contraintes FC1 à FC5 en vert](docs/visuels/pieuvre.webp)](docs/visuels/pieuvre.webp)
 
 Les traits représentent les interactions, pas l’ordre d’exécution. **FP1** relie le CSV aux données MongoDB à travers le système. **FP2** relie les données MongoDB à Boris et à l’équipe data. Les **FC** expriment les contraintes imposées au système.
+
+[![2.2 Pieuvre : interactions et fonctions de service](docs/visuels/tableau-06.svg)](docs/visuels/tableau-06.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Code | Fonction ou contrainte |
 | --- | --- |
@@ -119,6 +160,8 @@ Les traits représentent les interactions, pas l’ordre d’exécution. **FP1**
 | FC4 | Documenter, versionner et reproduire l’exécution. |
 | FC5 | Étudier la compatibilité, le coût et l’exploitation des options cloud. |
 
+</details>
+
 [![Contraintes FC1 à FC5 et critères de validation](docs/visuels/contraintes.webp)](docs/visuels/contraintes.webp)
 
 ### 2.3 Hiérarchisation proposée, pondération de 1 à 3
@@ -126,6 +169,11 @@ Les traits représentent les interactions, pas l’ordre d’exécution. **FP1**
 [![Matrice de hiérarchisation des fonctions, pondération de 1 à 3](docs/visuels/hierarchisation-matrice.webp)](docs/visuels/hierarchisation-matrice.webp)
 
 Chaque paire indique la fonction privilégiée et l’intensité de la préférence : **1 légère, 2 nette, 3 forte**. Cette pondération est une proposition d’analyse, à discuter avec Boris. Une contrainte reste obligatoire même si elle obtient zéro point.
+
+[![2.3 Hiérarchisation proposée, pondération de 1 à 3](docs/visuels/tableau-07.svg)](docs/visuels/tableau-07.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction | FP2 | FC1 | FC2 | FC3 | FC4 | FC5 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -136,7 +184,14 @@ Chaque paire indique la fonction privilégiée et l’intensité de la préfére
 | FC3 | — | — | — | — | FC3 · 1 | FC3 · 2 |
 | FC4 | — | — | — | — | — | FC4 · 1 |
 
+</details>
+
 [![Classement des fonctions et graphique des points, total 42 points](docs/visuels/hierarchisation-classement.webp)](docs/visuels/hierarchisation-classement.webp)
+
+[![2.3 Hiérarchisation proposée, pondération de 1 à 3](docs/visuels/tableau-08.svg)](docs/visuels/tableau-08.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Rang | Fonction | Points | Part du total |
 | --- | --- | ---: | ---: |
@@ -148,6 +203,8 @@ Chaque paire indique la fonction privilégiée et l’intensité de la préfére
 | 6 | FC4 · Reproductibilité | 1 | 2,38 % |
 | 7 | FC5 · Étude cloud | 0 | 0,00 % |
 | | **Total** | **42** | **100,00 %** |
+
+</details>
 
 ### 2.4 SADT : vue globale A0
 
@@ -161,6 +218,11 @@ L’étude documentaire AWS relève de FC5 et accompagne la mission. Elle n’es
 
 Le FAST se lit du **but** vers les fonctions techniques en demandant « Comment ? », et en sens inverse en demandant « Dans quel but ? ». Il complète le [workflow chronologique](#workflow).
 
+[![2.5 FAST général : du besoin aux moyens](docs/visuels/tableau-09.svg)](docs/visuels/tableau-09.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Besoin | Fonction technique | Moyens principaux |
 | --- | --- | --- |
 | FP1 | A1 · Préparer et valider | CSV et contrôles Python. |
@@ -172,6 +234,8 @@ Le FAST se lit du **but** vers les fonctions techniques en demandant « Comment 
 | FP2 | A7 · Documenter et transmettre | README, Git et dépôt GitHub. |
 | Transversal | A8 · Diagnostiquer les incidents | Interpréteurs, syntaxe, ports, ressources et connexions. |
 
+</details>
+
 ### 2.6 FAST détaillés A1 à A8
 
 Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les résultats historiques sont regroupés dans le [bilan](#resultats), avec leurs limites.
@@ -180,6 +244,11 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 <summary><strong>A1 · Préparer et valider les données</strong></summary>
 
 [![FAST A1 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a1.webp)](docs/visuels/fast-a1.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-10.svg)](docs/visuels/tableau-10.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -191,10 +260,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A2 · Convertir et migrer fidèlement</strong></summary>
 
 [![FAST A2 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a2.webp)](docs/visuels/fast-a2.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-11.svg)](docs/visuels/tableau-11.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -206,10 +282,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A3 · Prouver la fidélité et les types</strong></summary>
 
 [![FAST A3 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a3.webp)](docs/visuels/fast-a3.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-12.svg)](docs/visuels/tableau-12.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -221,10 +304,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A4 · Maîtriser les accès à MongoDB</strong></summary>
 
 [![FAST A4 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a4.webp)](docs/visuels/fast-a4.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-13.svg)](docs/visuels/tableau-13.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -236,10 +326,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A5 · Reproduire et conserver l’exécution</strong></summary>
 
 [![FAST A5 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a5.webp)](docs/visuels/fast-a5.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-14.svg)](docs/visuels/tableau-14.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -251,10 +348,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A6 · Exploiter, indexer et restituer</strong></summary>
 
 [![FAST A6 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a6.webp)](docs/visuels/fast-a6.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-15.svg)](docs/visuels/tableau-15.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -266,10 +370,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A7 · Documenter, tracer et transmettre</strong></summary>
 
 [![FAST A7 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a7.webp)](docs/visuels/fast-a7.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-16.svg)](docs/visuels/tableau-16.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -281,10 +392,17 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>A8 · Diagnostiquer et corriger les incidents</strong></summary>
 
 [![FAST A8 : fonctions et solutions techniques conservées du PowerPoint](docs/visuels/fast-a8.webp)](docs/visuels/fast-a8.webp)
+
+[![2.6 FAST détaillés A1 à A8](docs/visuels/tableau-17.svg)](docs/visuels/tableau-17.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction technique | Solutions et contrôles |
 | --- | --- |
@@ -296,9 +414,16 @@ Chaque volet associe le schéma FAST et son tableau de fonctions techniques. Les
 
 </details>
 
+</details>
+
 ### 2.7 Traçabilité du journal vers les fonctions
 
 Le journal historique comprend 68 pages et 62 sections. Il conserve aussi d’anciens états : la configuration de référence décrite ici est `migration_nosql.sejours`, avec identifiants de ligne et Decimal128. Un ancien kit basé sur `projet5_sante.admissions`, SHA-256 et montants arrondis ne doit pas être utilisé pour reproduire cette version.
+
+[![2.7 Traçabilité du journal vers les fonctions](docs/visuels/tableau-18.svg)](docs/visuels/tableau-18.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fonction | Sections du journal |
 | --- | --- |
@@ -311,87 +436,61 @@ Le journal historique comprend 68 pages et 62 sections. Il conserve aussi d’an
 | A7 · Transmission | 38–40, 48, 51, 53, 57, 60–62 |
 | A8 · Diagnostic | Transversal aux incidents des sections précédentes. |
 
+</details>
+
 Le journal est une pièce de travail conservée séparément, pas un fichier annoncé comme présent dans ce dépôt. La correspondance entre FP, FC, tâches et preuves figure aussi dans le [bilan de traçabilité](#tracabilite).
 
 <a id="planning"></a>
-## 3. Planning prévisionnel : étudiant et professionnel
-
-### 3.1 Deux scénarios pour le même projet
-
-Le scénario étudiant comprend **40 h de formation allouées au projet et 40 h de travail personnel**, soit **80 h**. Les 40 h de formation ne désignent pas 40 h d’entretien individuel avec le mentor. Leur répartition par lot ci-dessous est prévisionnelle, pas un relevé d’activité.
-
-Le scénario professionnel retient **35 h, soit 5 journées de 7 h**, pour une personne maîtrisant déjà Python, MongoDB, Docker et Git. Cette estimation de travail est propre au périmètre de ce projet ; elle ne constitue ni une durée observée, ni une norme du métier, ni un devis ferme. Elle suppose un environnement disponible et un CSV accessible, sans règle métier nouvelle ni incident majeur.
-
-Les deux scénarios couvrent le même résultat : cahier des charges et analyse fonctionnelle, migration locale, conteneurisation, contrôles, rôles, CRUD, index, export / réimport, documentation, étude AWS et présentation. Le temps étudiant comprend l’apprentissage, la recherche de solutions et les corrections nécessaires à la progression. Le professionnel mobilise des pratiques déjà acquises ; les contrôles et livrables restent exigés.
-
-### 3.2 Répartition prévisionnelle par lot
-
-| Lot | Travaux | Formation | Personnel | Total étudiant | Professionnel | Écart de charge |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| P1 | Cadrage, cahier des charges, analyse fonctionnelle et profilage | 8 h | 7 h | 15 h | 5 h | 10 h |
-| P2 | Migration Python et environnement Docker | 12 h | 12 h | 24 h | 11 h | 13 h |
-| P3 | Tests, contrôles et documentation technique | 10 h | 9 h | 19 h | 10 h | 9 h |
-| P4 | Recherches AWS | 3 h | 4 h | 7 h | 3 h | 4 h |
-| P5 | Support, remise et répétition | 7 h | 8 h | 15 h | 6 h | 9 h |
-| **Total** | | **40 h** | **40 h** | **80 h** | **35 h** | **45 h** |
-
-Le professionnel consacre notamment 10 h aux contrôles et à la documentation : la réduction de charge ne repose pas sur leur suppression. Les 45 h d’écart expriment la différence entre ces deux estimations ; elles ne mesurent pas une performance réelle ni une économie constatée.
-
-### 3.3 Ordonnancement comparatif, pour une personne
-
-Le planning de référence séquence les lots **P1, P2, P3, P4, puis P5**. L’étude AWS pourrait être déplacée après le cadrage, mais une personne ne réalise pas simultanément deux heures de travail différentes. Le planning ci-dessous réserve donc toute la charge, sans chevauchement artificiel.
-
-| Lot | Créneau étudiant, en heures de travail cumulées | Créneau professionnel, en heures de travail cumulées | Jalon de fin |
-| --- | --- | --- | --- |
-| P1 | h 0 à h 15 | h 0 à h 5 | Besoin, exigences et source caractérisés. |
-| P2 | h 15 à h 39 | h 5 à h 16 | Migration et environnement disponibles. |
-| P3 | h 39 à h 58 | h 16 à h 26 | Tests et procédures documentés. |
-| P4 | h 58 à h 65 | h 26 à h 29 | Comparaison AWS rédigée. |
-| P5 | h 65 à h 80 | h 29 à h 35 | Livrables vérifiés et présentation répétée. |
-
-À capacité identique de **7 h par jour**, cela représente **11,43 journées de travail étudiant** (12 jours ouvrés entamés) contre **5 journées professionnelles**. Ce sont des équivalents de charge. La durée calendaire de la formation dépend de la répartition effective des 40 h de formation et des 40 h personnelles, des autres activités et des rendez-vous de mentorat. Aucune date de début ou de fin n’est déduite sans ces disponibilités.
-
-Le précédent chemin logique de 73 h supposait une branche AWS en parallèle. Il ne représente pas la durée du planning étudiant à une seule ressource : **la référence retenue ici est 80 h étudiant contre 35 h professionnel**. Les temps réellement passés n’ayant pas été chronométrés, aucun suivi prévu/réalisé n’est calculé.
-
 <a id="cout"></a>
-## 4. Coût prévisionnel : comparaison à un professionnel
+## 3. Planning et coûts prévisionnels comparés
 
-### 4.1 Hypothèse de valorisation
+**Même périmètre et mêmes livrables : 40 h de formation + 40 h personnelles pour le scénario étudiant, contre 35 h estimées pour un professionnel maîtrisant déjà les outils.** Les charges et les coûts sont regroupés dans le tableau ci-dessous.
 
-Le tarif de référence retenu pour la comparaison est **700 € HT par journée de 7 h**, soit **100 € HT/h**. Il s’agit d’une hypothèse de calcul, pas d’un tarif de marché vérifié ni d’une facture. Le coût d’une prestation professionnelle est estimé sur ses **35 h**, et non sur les 80 h du parcours étudiant.
+### 3.1 Tableau unique de pilotage
 
-| Lot | Étudiant, 40 h + 40 h | Valorisation théorique des heures étudiantes à 100 €/h | Professionnel | Prestation professionnelle estimée à 100 € HT/h |
-| --- | ---: | ---: | ---: | ---: |
-| P1 · Cadrage et profilage | 15 h | 1 500 € | 5 h | 500 € HT |
-| P2 · Migration et Docker | 24 h | 2 400 € | 11 h | 1 100 € HT |
-| P3 · Tests et documentation | 19 h | 1 900 € | 10 h | 1 000 € HT |
-| P4 · Étude AWS | 7 h | 700 € | 3 h | 300 € HT |
-| P5 · Support et répétition | 15 h | 1 500 € | 6 h | 600 € HT |
-| **Total** | **80 h** | **8 000 €** | **35 h** | **3 500 € HT** |
+[![3.1 Tableau unique de pilotage](docs/visuels/tableau-19.svg)](docs/visuels/tableau-19.svg)
 
-La colonne étudiant donne uniquement une **équivalence de valeur du temps au même taux**. Les 8 000 € ne sont ni des frais de formation, ni une rémunération étudiante, ni un montant facturable au client. Ils comprennent déjà les 40 h personnelles. La prestation professionnelle indicative vaut **5 jours × 700 € HT = 3 500 € HT**.
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
-### 4.2 Lecture des écarts et limites
+| Lot et travaux | Prédécesseur retenu | Formation | Personnel | Total étudiant | Professionnel | Valeur théorique étudiant | Coût professionnel HT |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| P1 · Cadrage, cahier des charges, analyse fonctionnelle et profilage | — | 8 h | 7 h | 15 h | 5 h | 1 500 € | 500 € |
+| P2 · Migration Python et Docker | P1 | 12 h | 12 h | 24 h | 11 h | 2 400 € | 1 100 € |
+| P3 · Tests, contrôles et documentation | P2 | 10 h | 9 h | 19 h | 10 h | 1 900 € | 1 000 € |
+| P4 · Recherches AWS | P3, ordre retenu à une ressource | 3 h | 4 h | 7 h | 3 h | 700 € | 300 € |
+| P5 · Support, remise et répétition | P3 et P4 | 7 h | 8 h | 15 h | 6 h | 1 500 € | 600 € |
+| **TOTAL** | **P1–P2–P3–P4–P5** | **40 h** | **40 h** | **80 h** | **35 h** | **8 000 €** | **3 500 € HT** |
 
-| Indicateur prévisionnel | Comparaison |
-| --- | --- |
-| Charge totale | 80 h étudiant contre 35 h professionnel. |
-| Écart de charge | 45 h, soit 56,25 % de moins dans le scénario professionnel estimé. |
-| Rapport de charges | 80 / 35 = 2,29 environ ; ce rapport ne mesure pas une productivité constatée. |
-| Valorisation au même taux | 8 000 € théoriques pour le temps étudiant contre 3 500 € HT pour la prestation professionnelle estimée. |
-| Différence arithmétique | 4 500 € au taux commun ; aucune économie financière réelle démontrée. |
+</details>
 
-Les montants excluent l’infrastructure, les licences éventuelles, les frais et tout déploiement AWS. Les travaux futurs de TLS, de sauvegarde indépendante, de reprise après incident et de tests de charge demandent un chiffrage complémentaire. L’étude AWS reste documentaire dans les deux scénarios. Aucun montant TTC, coût réel de formation ni prix cloud n’est calculé. Une estimation professionnelle engageante nécessiterait de confirmer les exigences, l’environnement et les conditions de recette.
+### 3.2 Histogrammes et chemin critique
+
+[![Comparaison des charges et des coûts par lot, puis planning avec chemin critique étudiant et professionnel](docs/visuels/pilotage-planning-couts.png)](docs/visuels/pilotage-planning-couts.png)
+
+**Lecture du chemin critique :** pour le planning retenu à une seule personne, les lots se succèdent **P1–P2–P3–P4–P5**, sans chevauchement ni marge prévue entre eux. Le chemin critique du planning ainsi ordonnancé totalise **80 h étudiant** et **35 h professionnel**. Le placement de P4 après P3 est une contrainte d’organisation retenue, pas une dépendance technique : les recherches AWS pourraient commencer après le cadrage, sans faire disparaître leurs heures de travail.
+
+Les barres du planning représentent des heures de travail cumulées, pas des dates calendaires. Les jalons étudiants sont h 15, 39, 58, 65 et 80 ; les jalons professionnels h 5, 16, 26, 29 et 35. À capacité commune de 7 h/jour, les charges équivalent à **11,43 journées étudiant** (12 jours entamés) et **5 journées professionnelles**. Les disponibilités réelles de formation et de travail personnel déterminent les dates de réalisation.
+
+### 3.3 Hypothèses de lecture et de coût
+
+Les 40 h de formation ne sont pas 40 h d’entretien individuel avec le mentor. La répartition 40 + 40 est prévisionnelle ; elle comprend l’apprentissage, la recherche de solutions et les corrections. Les 35 h du professionnel sont une estimation pour ce projet, avec un environnement disponible et les outils déjà maîtrisés. Les tests et les livrables restent exigés dans les deux scénarios.
+
+Le taux de référence commun est **700 € HT par journée de 7 h, soit 100 €/h**. Le coût professionnel estimé est **35 h × 100 € HT = 3 500 € HT**. Les **8 000 €** correspondent uniquement à la valorisation théorique des 80 h étudiantes au même taux : ce ne sont ni des frais de formation, ni une rémunération, ni une facture au client.
+
+L’écart prévisionnel est de **45 h**, soit **56,25 %** de charge en moins dans le scénario professionnel et un rapport de charges d’environ **2,29**. Les **4 500 €** de différence arithmétique au taux commun ne constituent pas une économie réelle démontrée. Les temps n’ayant pas été chronométrés, aucun écart prévu/réalisé n’est calculé.
+
+Les montants excluent l’infrastructure, les licences éventuelles, les frais et un déploiement AWS. TLS, sauvegarde indépendante, reprise après incident et tests de charge demandent un cadrage et un chiffrage complémentaires. L’étude AWS reste documentaire. Aucun coût réel de formation, montant TTC ou tarif cloud n’est déduit de ces hypothèses.
 
 
 <a id="travaux"></a>
-## 5. Travaux réalisés et procédures d’exécution
+## 4. Travaux réalisés et procédures d’exécution
 
 Cette partie décrit les scripts présents dans le dépôt, leurs commandes et les résultats à contrôler. Les opérations restent distinctes : le lanceur automatise la migration, tandis que les vérifications, les exercices et les exports se déclenchent séparément. Les preuves historiques et les travaux complémentaires sont regroupés dans le [bilan](#bilan).
 
 
 <a id="workflow"></a>
-### 5.1 Workflow de toutes les tâches
+### 4.1 Workflow de toutes les tâches
 
 Le diagramme représente l’ordre de travail et les décisions de contrôle. La migration est automatisée par le lanceur ; les vérifications, exercices et exports se déclenchent séparément. Il ne s’agit pas d’une chaîne CI/CD exécutée par GitHub Actions.
 
@@ -429,6 +528,11 @@ flowchart TD
 
 **Repères :** A1 préparation, A2 migration, A3 preuves, A4 accès, A5 environnement, A6 exploitation, A7 documentation. **A8** couvre le diagnostic transversal des erreurs.
 
+[![Tableau des tâches et des exécutions](docs/visuels/tableau-20.svg)](docs/visuels/tableau-20.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Ordre | Tâche | Où / avec quoi | Résultat à contrôler |
 | --- | --- | --- | --- |
 | 1 · A7 | Récupérer les scripts | Git : `git clone`, puis `git status -sb` | Dépôt accessible et révision connue. |
@@ -452,8 +556,10 @@ flowchart TD
 | 19 · Étude | Comparer les options AWS | Recherche documentaire et échanges avec le mentor | Utilité, limites et critères de coût explicités ; aucun déploiement annoncé. |
 | 20 · A7 | Préparer la remise et l’oral | README, lien GitHub, Compose, présentation et autoévaluation | Fichiers cohérents, accès évaluateur et démonstration répétée. |
 
+</details>
+
 <a id="architecture"></a>
-### 5.2 Architecture et connexions
+### 4.2 Architecture et connexions
 
 ```mermaid
 flowchart TD
@@ -467,6 +573,11 @@ flowchart TD
     class S,M,V stockage
 ```
 
+[![4.2 Architecture et connexions](docs/visuels/tableau-21.svg)](docs/visuels/tableau-21.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Élément | Configuration |
 | --- | --- |
 | Projet Compose principal | `migration-nosql` |
@@ -479,10 +590,17 @@ flowchart TD
 | Image MongoDB | `mongo:8.0` dans Compose |
 | Dépendances Python | `pymongo==4.20.0` ; `dnspython==2.9.2` |
 
+</details>
+
 Le healthcheck vérifie la disponibilité de MongoDB. La réussite d’un `ping` ne prouve pas les autorisations de lecture ou d’écriture.
 
 <a id="fichiers"></a>
-### 5.3 Fichiers et responsabilités
+### 4.3 Fichiers et responsabilités
+
+[![4.3 Fichiers et responsabilités](docs/visuels/tableau-22.svg)](docs/visuels/tableau-22.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Fichier | Responsabilité |
 | --- | --- |
@@ -499,10 +617,12 @@ Le healthcheck vérifie la disponibilité de MongoDB. La réussite d’un `ping`
 | [Dockerfile](Dockerfile) | Construire l’image Python et y copier le script de migration. |
 | [requirements.txt](requirements.txt) | Fixer les versions des dépendances Python. |
 
+</details>
+
 Le CSV est fourni séparément par la mission. Les exports et les fichiers de secrets restent locaux, exclus du dépôt.
 
 <a id="installation"></a>
-### 5.4 Installation et lancement
+### 4.4 Installation et lancement
 
 #### Prérequis
 
@@ -583,7 +703,7 @@ Ce réglage disparaît à la fermeture du terminal et ne remplace pas les politi
 </details>
 
 <a id="executions"></a>
-### 5.5 Exécutions et contrôles
+### 4.5 Exécutions et contrôles
 
 #### A1 · Vérifier le CSV sans écrire dans MongoDB
 
@@ -696,13 +816,9 @@ Puis fournir les secrets actuels et recréer MongoDB seul :
 
 ```powershell
 try {
-    $comptesPersistance = @{
-        MONGODB_ADMIN_PASSWORD = "admin_projet5"
-        MONGODB_PASSWORD = "migration_app"
-        MONGODB_READ_PASSWORD = "lecture_app"
-    }
-    foreach ($variablePersistance in $comptesPersistance.Keys) {
-        $secretPersistance = Read-Host "Mot de passe de $($comptesPersistance[$variablePersistance])" -AsSecureString
+    # Les valeurs des secrets proviennent uniquement de la saisie masquee.
+    foreach ($variablePersistance in @("MONGODB_ADMIN_PASSWORD", "MONGODB_PASSWORD", "MONGODB_READ_PASSWORD")) {
+        $secretPersistance = Read-Host "Secret a saisir pour $variablePersistance" -AsSecureString
         $valeurPersistance = [System.Net.NetworkCredential]::new("", $secretPersistance).Password
         Set-Item -Path "Env:$variablePersistance" -Value $valeurPersistance
     }
@@ -726,9 +842,14 @@ Ne pas supprimer le volume ni utiliser `docker compose down -v` dans ce test. La
 </details>
 
 <a id="dictionnaire"></a>
-### 5.6 Dictionnaire des 15 champs
+### 4.6 Dictionnaire des 15 champs
 
 Les **15 champs source** restent présents sous leurs noms d’origine, auxquels s’ajoute `_id` : un document de `sejours` contient donc 16 champs dans le modèle décrit.
+
+[![4.6 Dictionnaire des 15 champs](docs/visuels/tableau-23.svg)](docs/visuels/tableau-23.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Champ source / MongoDB | Signification | Type BSON | Règle appliquée |
 | --- | --- | --- | --- |
@@ -748,6 +869,8 @@ Les **15 champs source** restent présents sous leurs noms d’origine, auxquels
 | `Medication` | Médicament indiqué | `string` | Texte conservé. |
 | `Test Results` | Résultat de test indiqué | `string` | Texte conservé, sans interprétation ajoutée. |
 
+</details>
+
 **Champ technique :** `_id` est une chaîne `healthcare_ligne_N`. La première ligne de données, après l’en-tête, donne `healthcare_ligne_2`.
 
 #### Choix de conservation
@@ -761,13 +884,20 @@ Les **15 champs source** restent présents sous leurs noms d’origine, auxquels
 La conversion et les types attendus n’équivalent pas à une validation clinique ou métier complète. Par exemple, la fonction actuelle ne vérifie pas une plage d’âge métier.
 
 <a id="droits"></a>
-### 5.7 Authentification et droits
+### 4.7 Authentification et droits
+
+[![4.7 Authentification et droits](docs/visuels/tableau-24.svg)](docs/visuels/tableau-24.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Compte | Base d’authentification | Rôle | Usage |
 | --- | --- | --- | --- |
 | `admin_projet5` | `admin` | `root` à l’initialisation | Administration du laboratoire. |
 | `migration_app` | `migration_nosql` | `readWrite` | Migration, exercices et réimport. |
 | `lecture_app` | `migration_nosql` | `read` | Comparaisons, lecture et export. |
+
+</details>
 
 Le rôle `readWrite` est large dans la base : il n’est pas limité à une seule collection ou à l’insertion.
 
@@ -798,18 +928,25 @@ Quitter mongosh avec `exit` avant de reprendre des commandes PowerShell.
 
 #### Secrets et portée de la sécurité
 
+[![Secrets et portée de la sécurité](docs/visuels/tableau-25.svg)](docs/visuels/tableau-25.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Variable requise par Compose | Compte associé |
 | --- | --- |
 | `MONGODB_ADMIN_PASSWORD` | `admin_projet5` |
 | `MONGODB_PASSWORD` | `migration_app` |
 | `MONGODB_READ_PASSWORD` | `lecture_app` |
 
+</details>
+
 Les secrets sont saisis à l’exécution. Aucun mot de passe ne doit être commité. Le lanceur retire ses variables de la session à la fin ; elles restent accessibles dans la configuration des conteneurs aux personnes disposant des droits Docker.
 
 Le port publié est lié à `127.0.0.1`. **TLS n’est pas configuré** dans le laboratoire décrit : authentification et chiffrement des échanges sont deux sujets distincts.
 
 <a id="export"></a>
-### 5.8 Export et réimport
+### 4.8 Export et réimport
 
 Ces scripts locaux utilisent l’instance authentifiée **27019**. Les comptes `lecture_app` et `migration_app` doivent déjà exister dans `migration_nosql`.
 
@@ -842,11 +979,18 @@ Alternative dans la **console Python de JupyterLab** :
 %run verification_reimport.py
 ```
 
+[![4.8 Export et réimport](docs/visuels/tableau-26.svg)](docs/visuels/tableau-26.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Étape | Saisie demandée | Sortie et effet |
 | --- | --- | --- |
 | Export | Mot de passe de `lecture_app` | Écrit `exports/sejours.jsonl` ; un fichier existant est remplacé. |
 | Réimport | Mot de passe de `migration_app` | Crée une collection distincte ; conserver son nom exact affiché. |
 | Comparaison | Nom de cette collection, puis mot de passe de `lecture_app` | Compare les documents par `_id` et contrôle les effectifs. |
+
+</details>
 
 Le format **Extended JSON canonique** permet de conserver les types BSON lors du réimport. La comparaison porte sur `sejours` et la copie MongoDB ; elle doit se faire sans modification concurrente de la source.
 
@@ -863,9 +1007,14 @@ Réimportation fidèle : OK
 Le nom de collection change à chaque exécution. Ce réimport local ne démontre pas à lui seul une restauration après perte du stockage.
 
 <a id="tests"></a>
-### 5.9 Instance neuve et tests négatifs
+### 4.9 Instance neuve et tests négatifs
 
 #### Une instance de test distincte
+
+[![Une instance de test distincte](docs/visuels/tableau-27.svg)](docs/visuels/tableau-27.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Paramètre | Valeur |
 | --- | --- |
@@ -874,6 +1023,8 @@ Le nom de collection change à chaque exécution. Ce réimport local ne démontr
 | Accès Windows | `127.0.0.1:27020` |
 | Volume déclaré | `mongodb_init_data`, distinct du volume principal |
 | Initialisation | [mongo-init/01-users.js](mongo-init/01-users.js) |
+
+</details>
 
 Sur volume vide, l’image crée l’administrateur dans `admin`, puis le script crée les comptes applicatifs. **L’initialisation ne se rejoue pas sur un volume déjà initialisé.**
 
@@ -884,13 +1035,9 @@ Docker Desktop doit être démarré. Depuis la racine du projet :
 
 ```powershell
 try {
-    $comptesTest = @{
-        MONGODB_ADMIN_PASSWORD = "admin_projet5"
-        MONGODB_PASSWORD = "migration_app"
-        MONGODB_READ_PASSWORD = "lecture_app"
-    }
-    foreach ($variableTest in $comptesTest.Keys) {
-        $secretTest = Read-Host "Mot de passe de $($comptesTest[$variableTest])" -AsSecureString
+    # Les valeurs des secrets proviennent uniquement de la saisie masquee.
+    foreach ($variableTest in @("MONGODB_ADMIN_PASSWORD", "MONGODB_PASSWORD", "MONGODB_READ_PASSWORD")) {
+        $secretTest = Read-Host "Secret a saisir pour $variableTest" -AsSecureString
         $valeurTest = [System.Net.NetworkCredential]::new("", $secretTest).Password
         Set-Item -Path "Env:$variableTest" -Value $valeurTest
     }
@@ -952,6 +1099,11 @@ Les scripts CRUD, export et réimport gardent leur cible locale **27019** ; ils 
 
 #### Résultats consignés et portée des essais
 
+[![Résultats consignés et portée des essais](docs/visuels/tableau-28.svg)](docs/visuels/tableau-28.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
+
 | Essai | Résultat documenté | Portée |
 | --- | --- | --- |
 | Création des comptes sur volume neuf, 20/11 | Connexions et rôles confirmés | Configuration isolée sur 27020. |
@@ -960,13 +1112,20 @@ Les scripts CRUD, export et réimport gardent leur cible locale **27019** ; ils 
 | Source avec `Age` vide, 21/11 | `ValueError` : `Ligne 2 : champ vide : Age` | CSV temporaire ; source d’origine conservée. |
 | Attente BSON `Age=string` volontairement erronée | `RuntimeError` de types incorrects | Copie du code en mémoire ; aucun document ni fichier Python modifié. |
 
+</details>
+
 Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes dans le dépôt. Leur résultat documenté n’est pas une couverture exhaustive de tous les cas invalides.
 
 <a id="bilan"></a>
-## 6. Bilan, limites et perspectives
+## 5. Bilan, limites et perspectives
 
 <a id="resultats"></a>
-### 6.1 Résultats et preuves
+### 5.1 Résultats et preuves
+
+[![5.1 Résultats et preuves](docs/visuels/tableau-29.svg)](docs/visuels/tableau-29.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Indicateur | Résultat consigné | Interprétation |
 | --- | --- | --- |
@@ -982,10 +1141,17 @@ Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes da
 | Indexation | **55 500 puis 1 document examiné** | Recherche exacte testée, pas une mesure de temps. |
 | Lancement principal, 21/11 | `demarrer.ps1` exécuté avec succès | Volume principal existant ; contrôle du nombre OK. |
 
+</details>
+
 Les résultats ci-dessus reprennent les exécutions déjà consignées dans le projet. Les programmes produisent leurs sorties à la demande ; aucun tableau de bord ou badge de CI ne recalcule automatiquement ces valeurs dans ce README.
 
 <a id="tracabilite"></a>
 #### Traçabilité des fonctions
+
+[![Traçabilité des fonctions](docs/visuels/tableau-30.svg)](docs/visuels/tableau-30.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Besoin / contrainte | Tâches | Preuve associée |
 | --- | --- | --- |
@@ -998,8 +1164,15 @@ Les résultats ci-dessus reprennent les exécutions déjà consignées dans le p
 | FC5 · Cloud | Étude documentaire | Comparaison des options ; aucun déploiement local transformé en preuve cloud. |
 | A8 · Diagnostic | Transversal | Chemins, interpréteurs, ports, erreurs d’éditeur et connexions à contrôler. |
 
+</details>
+
 <a id="limites"></a>
-### 6.2 Limites et évolutions
+### 5.2 Limites et évolutions
+
+[![5.2 Limites et évolutions](docs/visuels/tableau-31.svg)](docs/visuels/tableau-31.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Sujet | Limite actuelle | Travail complémentaire |
 | --- | --- | --- |
@@ -1013,10 +1186,17 @@ Les résultats ci-dessus reprennent les exécutions déjà consignées dans le p
 | Scalabilité | Une instance MongoDB locale. | Étudier les besoins avant réplication ou sharding ; Docker seul n’en démontre pas la mise en place. |
 | Installation neuve | Configuration de test isolée validée ; lancement principal validé sur volume existant. | Répéter le parcours principal définitif sur une instance vierge isolée. |
 
+</details>
+
 <a id="etude-aws"></a>
 #### Perspective AWS
 
 La mission demande des **recherches**, sans déploiement cloud à réaliser dans cette étape. Cette étude est à discuter avec le mentor et n’est pas évaluée comme un déploiement dans le cadre décrit.
+
+[![Perspective AWS](docs/visuels/tableau-32.svg)](docs/visuels/tableau-32.svg)
+
+<details>
+<summary>Version texte du tableau et liens actifs</summary>
 
 | Option | Rôle à étudier | Point de décision |
 | --- | --- | --- |
@@ -1025,12 +1205,14 @@ La mission demande des **recherches**, sans déploiement cloud à réaliser dans
 | Amazon ECS | Exécuter les conteneurs. | Concevoir le stockage, la disponibilité et la reprise. |
 | Amazon RDS | Service de bases relationnelles. | La formulation « RDS pour MongoDB » du scénario ne correspond pas à un moteur MongoDB proposé par RDS. |
 
+</details>
+
 Les coûts dépendent notamment de la région, du calcul, du stockage, des I/O, des sauvegardes et des transferts. Aucun prix ni déploiement AWS n’est présenté comme validé.
 
 Sources officielles pour poursuivre l’étude : [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html), [différences DocumentDB / MongoDB](https://docs.aws.amazon.com/documentdb/latest/devguide/functional-differences.html), [stockage des tâches ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using_data_volumes.html).
 
 <a id="remise"></a>
-### 6.3 Préparation de la remise
+### 5.3 Préparation de la remise
 
 #### Versionnement
 
@@ -1081,4 +1263,5 @@ Les notes Speaker contiennent le discours et les commandes de démonstration. Le
 [Revenir au sommaire](#sommaire)
 
 </div>
+
 

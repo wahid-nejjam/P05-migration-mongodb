@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="606" viewBox="0 0 1100 606.0" role="img">
+<title>Sommaire du dossier projet</title>
+<rect width="1100" height="606.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="606.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">Sommaire du dossier projet</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Partie</text>
+<path d="M 405.7652774226541 100 v 58.0" stroke="#BDD5E4"/>
+<text x="419.7652774226541" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Accès direct</text>
+<rect x="32" y="158.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">1. Contexte et cahier des</text>
+<text x="46" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">charges</text>
+<path d="M 405.7652774226541 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="419.7652774226541" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Périmètre, livrables, exigences et recette.</text>
+<rect x="32" y="244.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">2. Analyse fonctionnelle</text>
+<path d="M 405.7652774226541 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="419.7652774226541" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Bête à cornes, pieuvre, hiérarchisation, SADT et FAST A1 à</text>
+<text x="419.7652774226541" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A8.</text>
+<rect x="32" y="330.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">3. Planning et coûts</text>
+<text x="46" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">prévisionnels</text>
+<path d="M 405.7652774226541 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="419.7652774226541" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Tableau unique, histogrammes et chemin critique ; 40 + 40 h</text>
+<text x="419.7652774226541" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">comparées au professionnel.</text>
+<rect x="32" y="416.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 416.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">4. Travaux et exécutions</text>
+<path d="M 405.7652774226541 416.0 v 86.0" stroke="#BDD5E4"/>
+<text x="419.7652774226541" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Workflow, architecture, fichiers, installation, commandes,</text>
+<text x="419.7652774226541" y="468.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">dictionnaire, droits, export, tests.</text>
+<rect x="32" y="502.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 502.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">5. Bilan et perspectives</text>
+<path d="M 405.7652774226541 502.0 v 58.0" stroke="#BDD5E4"/>
+<text x="419.7652774226541" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Résultats, traçabilité, limites, AWS et remise.</text>
+</svg>

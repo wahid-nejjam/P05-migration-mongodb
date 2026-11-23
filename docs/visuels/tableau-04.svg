@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1514" height="1092" viewBox="0 0 1514.3 1092.0" role="img">
+<title>1.3 Exigences et recette</title>
+<rect width="1514.3" height="1092.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="1092.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">1.3 Exigences et recette</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1450.3" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Réf.</text>
+<path d="M 142.0 100 v 58.0" stroke="#BDD5E4"/>
+<text x="156.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Exigence</text>
+<path d="M 482.3 100 v 58.0" stroke="#BDD5E4"/>
+<text x="496.3" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Critère de validation</text>
+<path d="M 982.3 100 v 58.0" stroke="#BDD5E4"/>
+<text x="996.3" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Moyen de preuve / portée</text>
+<rect x="32" y="158.0" width="1450.3" height="86.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E01 /</text>
+<text x="46" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP1</text>
+<path d="M 142.0 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Migrer fidèlement les séjours</text>
+<path d="M 482.3 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 documents pour la source étudiée,</text>
+<text x="496.3" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">aucun document absent ou différent</text>
+<path d="M 982.3 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparaison complète.</text>
+<rect x="32" y="244.0" width="1450.3" height="114.0" fill="#CFE2EF"/>
+<path d="M 32 244.0 v 114.0" stroke="#BDD5E4"/>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E02 /</text>
+<text x="46" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC1</text>
+<path d="M 142.0 244.0 v 114.0" stroke="#BDD5E4"/>
+<text x="156.0" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Refuser une source</text>
+<text x="156.0" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">techniquement invalide</text>
+<path d="M 482.3 244.0 v 114.0" stroke="#BDD5E4"/>
+<text x="496.3" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">En-tête attendu, champs renseignés,</text>
+<text x="496.3" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">conversions valides, montants finis, dates</text>
+<text x="496.3" y="324.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">cohérentes</text>
+<path d="M 982.3 244.0 v 114.0" stroke="#BDD5E4"/>
+<text x="996.3" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">verifier_csv avant la connexion du script ;</text>
+<text x="996.3" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">exemple Age vide refusé.</text>
+<rect x="32" y="358.0" width="1450.3" height="86.0" fill="#DCECF7"/>
+<path d="M 32 358.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E03 /</text>
+<text x="46" y="410.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC1</text>
+<path d="M 142.0 358.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Conserver les types utiles</text>
+<path d="M 482.3 358.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Deux entiers, deux dates et un Decimal128 ;</text>
+<text x="496.3" y="410.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">textes conservés</text>
+<path d="M 982.3 358.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Dictionnaire et contrôle des cinq champs</text>
+<text x="996.3" y="410.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">BSON.</text>
+<rect x="32" y="444.0" width="1450.3" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 444.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="468.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E04 /</text>
+<text x="46" y="496.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 142.0 444.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="468.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Permettre l’exploitation</text>
+<path d="M 482.3 444.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="468.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">CRUD sur collection de test, index non</text>
+<text x="496.3" y="496.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">unique, export typé et réimport fidèle</text>
+<path d="M 982.3 444.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="468.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Exécutions et export / réimport.</text>
+<rect x="32" y="530.0" width="1450.3" height="86.0" fill="#DCECF7"/>
+<path d="M 32 530.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="554.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E05 /</text>
+<text x="46" y="582.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC2</text>
+<path d="M 142.0 530.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="554.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Différencier les accès</text>
+<path d="M 482.3 530.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="554.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Administration, readWrite, read ; lecture</text>
+<text x="496.3" y="582.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">autorisée et écriture lecteur refusée</text>
+<path d="M 982.3 530.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="554.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Rôles et essais. TLS reste à préparer.</text>
+<rect x="32" y="616.0" width="1450.3" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 616.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="640.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E06 /</text>
+<text x="46" y="668.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC3</text>
+<path d="M 142.0 616.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="640.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Conteneuriser la migration et</text>
+<text x="156.0" y="668.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">MongoDB</text>
+<path d="M 482.3 616.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="640.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Deux services, source en lecture seule,</text>
+<text x="496.3" y="668.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">attente MongoDB et volume persistant</text>
+<path d="M 982.3 616.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="640.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Architecture, Compose et contrôle de</text>
+<text x="996.3" y="668.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">persistance.</text>
+<rect x="32" y="702.0" width="1450.3" height="86.0" fill="#DCECF7"/>
+<path d="M 32 702.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="726.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E07 /</text>
+<text x="46" y="754.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC4</text>
+<path d="M 142.0 702.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="726.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Reproduire le même traitement</text>
+<path d="M 482.3 702.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="726.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Même CSV inchangé : effectif stable et</text>
+<text x="496.3" y="754.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">contenu conforme après relance</text>
+<path d="M 982.3 702.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="726.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Identifiant de ligne et upsert. Ne couvre</text>
+<text x="996.3" y="754.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">pas un CSV réordonné ou raccourci.</text>
+<rect x="32" y="788.0" width="1450.3" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 788.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="812.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E08 /</text>
+<text x="46" y="840.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC4</text>
+<path d="M 142.0 788.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="812.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Transmettre et versionner</text>
+<path d="M 482.3 788.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="812.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Procédure, schéma, rôles, dépendances et</text>
+<text x="496.3" y="840.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">commandes consultables</text>
+<path d="M 982.3 788.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="812.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">README et scripts GitHub, données et secrets</text>
+<text x="996.3" y="840.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">exclus.</text>
+<rect x="32" y="874.0" width="1450.3" height="86.0" fill="#DCECF7"/>
+<path d="M 32 874.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="898.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E09 /</text>
+<text x="46" y="926.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC5</text>
+<path d="M 142.0 874.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="898.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Étudier les options AWS</text>
+<path d="M 482.3 874.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="898.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Expliquer le rôle, les avantages et les</text>
+<text x="496.3" y="926.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">limites de S3, ECS, DocumentDB et RDS</text>
+<path d="M 982.3 874.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="898.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Étude AWS. Corriger la formulation « RDS</text>
+<text x="996.3" y="926.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">pour MongoDB ».</text>
+<rect x="32" y="960.0" width="1450.3" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 960.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="984.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">E10</text>
+<path d="M 142.0 960.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="984.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Préparer la soutenance</text>
+<path d="M 482.3 960.0 v 86.0" stroke="#BDD5E4"/>
+<text x="496.3" y="984.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Contexte, choix, schémas, architecture et</text>
+<text x="496.3" y="1012.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">démonstration locale en 15 minutes</text>
+<path d="M 982.3 960.0 v 86.0" stroke="#BDD5E4"/>
+<text x="996.3" y="984.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Support principal, puis 10 minutes de</text>
+<text x="996.3" y="1012.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">discussion et 5 de débrief.</text>
+</svg>

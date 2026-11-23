@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="494" viewBox="0 0 1100 494.0" role="img">
+<title>2.6 FAST détaillés A1 à A8</title>
+<rect width="1100" height="494.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="494.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">2.6 FAST détaillés A1 à A8</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Fonction technique</text>
+<path d="M 448.7816091954023 100 v 58.0" stroke="#BDD5E4"/>
+<text x="462.7816091954023" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Solutions et contrôles</text>
+<rect x="32" y="158.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT7.1 Documenter les procédures</text>
+<path d="M 448.7816091954023 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="462.7816091954023" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">README : procédures ; Contrôles et limites</text>
+<rect x="32" y="216.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT7.2 Exclure données et secrets</text>
+<path d="M 448.7816091954023 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="462.7816091954023" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">.gitignore, git ls-files ; CSV et exports exclus</text>
+<rect x="32" y="274.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT7.3 Contrôler et enregistrer</text>
+<path d="M 448.7816091954023 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="462.7816091954023" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Diff, commits et état Git ; Contrôle des espaces</text>
+<rect x="32" y="332.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT7.4 Rechercher des secrets ciblés</text>
+<path d="M 448.7816091954023 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="462.7816091954023" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Scan ciblé de l’historique ; 31 versions, 0 suspecte</text>
+<rect x="32" y="390.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT7.5 Transmettre le dépôt privé</text>
+<path d="M 448.7816091954023 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="462.7816091954023" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">GCM, origin et push ; main suit origin/main</text>
+</svg>

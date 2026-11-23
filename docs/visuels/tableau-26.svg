@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1147" height="462" viewBox="0 0 1147.1 462.0" role="img">
+<title>4.8 Export et réimport</title>
+<rect width="1147.1" height="462.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="462.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">4.8 Export et réimport</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1083.1" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Étape</text>
+<path d="M 142.0 100 v 58.0" stroke="#BDD5E4"/>
+<text x="156.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Saisie demandée</text>
+<path d="M 615.1 100 v 58.0" stroke="#BDD5E4"/>
+<text x="629.1" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Sortie et effet</text>
+<rect x="32" y="158.0" width="1083.1" height="86.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Export</text>
+<path d="M 142.0 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Mot de passe de lecture_app</text>
+<path d="M 615.1 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="629.1" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Écrit exports/sejours.jsonl ; un fichier</text>
+<text x="629.1" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">existant est remplacé.</text>
+<rect x="32" y="244.0" width="1083.1" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Réimpor</text>
+<text x="46" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">t</text>
+<path d="M 142.0 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Mot de passe de migration_app</text>
+<path d="M 615.1 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="629.1" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Crée une collection distincte ; conserver</text>
+<text x="629.1" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">son nom exact affiché.</text>
+<rect x="32" y="330.0" width="1083.1" height="86.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Compara</text>
+<text x="46" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">ison</text>
+<path d="M 142.0 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Nom de cette collection, puis mot de</text>
+<text x="156.0" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">passe de lecture_app</text>
+<path d="M 615.1 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="629.1" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Compare les documents par _id et contrôle</text>
+<text x="629.1" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">les effectifs.</text>
+</svg>

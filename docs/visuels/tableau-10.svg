@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="494" viewBox="0 0 1100 494.0" role="img">
+<title>2.6 FAST détaillés A1 à A8</title>
+<rect width="1100" height="494.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="494.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">2.6 FAST détaillés A1 à A8</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Fonction technique</text>
+<path d="M 501.81395348837214 100 v 58.0" stroke="#BDD5E4"/>
+<text x="515.8139534883721" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Solutions et contrôles</text>
+<rect x="32" y="158.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT1.1 Situer les fichiers et les outils</text>
+<path d="M 501.81395348837214 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="515.8139534883721" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Path et dossier du script ; JupyterLab, %run</text>
+<rect x="32" y="216.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT1.2 Lire et profiler le CSV</text>
+<path d="M 501.81395348837214 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="515.8139534883721" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">DictReader, utf-8-sig ; Vides et doublons</text>
+<rect x="32" y="274.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT1.3 Contrôler nombres et dates</text>
+<path d="M 501.81395348837214 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="515.8139534883721" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">int, Decimal, strptime ; Ordre des dates</text>
+<rect x="32" y="332.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT1.4 Conserver les valeurs source</text>
+<path d="M 501.81395348837214 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="515.8139534883721" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">534 doublons conservés ; 108 montants négatifs</text>
+<rect x="32" y="390.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FT1.5 Refuser un CSV invalide</text>
+<path d="M 501.81395348837214 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="515.8139534883721" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">verifier_csv avant connexion ; Age vide : refus</text>
+</svg>

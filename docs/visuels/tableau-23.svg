@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1354" viewBox="0 0 1100 1354.0" role="img">
+<title>4.6 Dictionnaire des 15 champs</title>
+<rect width="1100" height="1354.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="1354.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">4.6 Dictionnaire des 15 champs</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="86.0" fill="#15364F"/>
+<path d="M 32 100 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Champ source /</text>
+<text x="46" y="152.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">MongoDB</text>
+<path d="M 226.38306617344844 100 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Signification</text>
+<path d="M 456.1085080147966 100 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Type</text>
+<text x="470.1085080147966" y="152.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">BSON</text>
+<path d="M 573.2067406494041 100 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Règle appliquée</text>
+<rect x="32" y="186.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 186.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Name</text>
+<path d="M 226.38306617344844 186.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Nom indiqué pour le</text>
+<text x="240.38306617344844" y="238.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">séjour</text>
+<path d="M 456.1085080147966 186.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 186.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé ; aucun identifiant patient</text>
+<text x="587.2067406494041" y="238.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">déduit.</text>
+<rect x="32" y="272.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 272.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Age</text>
+<path d="M 226.38306617344844 272.0 v 58.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Âge indiqué</text>
+<path d="M 456.1085080147966 272.0 v 58.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">int</text>
+<path d="M 573.2067406494041 272.0 v 58.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Conversion en entier.</text>
+<rect x="32" y="330.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Gender</text>
+<path d="M 226.38306617344844 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Genre indiqué</text>
+<path d="M 456.1085080147966 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="388.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Blood Type</text>
+<path d="M 226.38306617344844 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Groupe sanguin</text>
+<text x="240.38306617344844" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">indiqué</text>
+<path d="M 456.1085080147966 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé ; référentiel métier non</text>
+<text x="587.2067406494041" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">validé.</text>
+<rect x="32" y="474.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Medical</text>
+<text x="46" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Condition</text>
+<path d="M 226.38306617344844 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Affection indiquée</text>
+<path d="M 456.1085080147966 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="560.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Date of</text>
+<text x="46" y="612.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Admission</text>
+<path d="M 226.38306617344844 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Date d’admission</text>
+<path d="M 456.1085080147966 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">date</text>
+<path d="M 573.2067406494041 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Source YYYY-MM-DD, conversion en date BSON.</text>
+<rect x="32" y="646.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 646.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Doctor</text>
+<path d="M 226.38306617344844 646.0 v 58.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Médecin indiqué</text>
+<path d="M 456.1085080147966 646.0 v 58.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 646.0 v 58.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="704.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 704.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="728.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Hospital</text>
+<path d="M 226.38306617344844 704.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="728.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Établissement</text>
+<text x="240.38306617344844" y="756.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">indiqué</text>
+<path d="M 456.1085080147966 704.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="728.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 704.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="728.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="790.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 790.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Insurance</text>
+<text x="46" y="842.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Provider</text>
+<path d="M 226.38306617344844 790.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Assureur indiqué</text>
+<path d="M 456.1085080147966 790.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 790.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="876.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 876.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="900.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Billing Amount</text>
+<path d="M 226.38306617344844 876.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="900.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Montant source</text>
+<path d="M 456.1085080147966 876.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="900.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">decimal</text>
+<path d="M 573.2067406494041 876.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="900.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Decimal128, sans arrondi ajouté ; négatifs</text>
+<text x="587.2067406494041" y="928.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">conservés.</text>
+<rect x="32" y="962.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 962.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="986.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Room Number</text>
+<path d="M 226.38306617344844 962.0 v 58.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="986.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Numéro de chambre</text>
+<path d="M 456.1085080147966 962.0 v 58.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="986.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">int</text>
+<path d="M 573.2067406494041 962.0 v 58.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="986.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Conversion en entier.</text>
+<rect x="32" y="1020.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 1020.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="1044.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Admission Type</text>
+<path d="M 226.38306617344844 1020.0 v 58.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="1044.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Type d’admission</text>
+<path d="M 456.1085080147966 1020.0 v 58.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="1044.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 1020.0 v 58.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="1044.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="1078.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 1078.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1102.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Discharge Date</text>
+<path d="M 226.38306617344844 1078.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="1102.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Date de sortie</text>
+<path d="M 456.1085080147966 1078.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="1102.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">date</text>
+<path d="M 573.2067406494041 1078.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="1102.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Source YYYY-MM-DD ; sortie au moins égale à</text>
+<text x="587.2067406494041" y="1130.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">l’admission.</text>
+<rect x="32" y="1164.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 1164.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="1188.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Medication</text>
+<path d="M 226.38306617344844 1164.0 v 58.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="1188.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Médicament indiqué</text>
+<path d="M 456.1085080147966 1164.0 v 58.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="1188.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 1164.0 v 58.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="1188.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé.</text>
+<rect x="32" y="1222.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 1222.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1246.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Test Results</text>
+<path d="M 226.38306617344844 1222.0 v 86.0" stroke="#BDD5E4"/>
+<text x="240.38306617344844" y="1246.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Résultat de test</text>
+<text x="240.38306617344844" y="1274.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">indiqué</text>
+<path d="M 456.1085080147966 1222.0 v 86.0" stroke="#BDD5E4"/>
+<text x="470.1085080147966" y="1246.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">string</text>
+<path d="M 573.2067406494041 1222.0 v 86.0" stroke="#BDD5E4"/>
+<text x="587.2067406494041" y="1246.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Texte conservé, sans interprétation ajoutée.</text>
+</svg>

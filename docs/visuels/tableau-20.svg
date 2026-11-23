@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1522" height="1896" viewBox="0 0 1522.6 1896.0" role="img">
+<title>Tableau des tâches et des exécutions</title>
+<rect width="1522.6" height="1896.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="1896.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">Tableau des tâches et des exécutions</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1458.6" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Ordre</text>
+<path d="M 142.0 100 v 58.0" stroke="#BDD5E4"/>
+<text x="156.0" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Tâche</text>
+<path d="M 490.6 100 v 58.0" stroke="#BDD5E4"/>
+<text x="504.6" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Où / avec quoi</text>
+<path d="M 990.6 100 v 58.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Résultat à contrôler</text>
+<rect x="32" y="158.0" width="1458.6" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">1 · A7</text>
+<path d="M 142.0 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="156.0" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Récupérer les scripts</text>
+<path d="M 490.6 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="504.6" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Git : git clone, puis git status -sb</text>
+<path d="M 990.6 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Dépôt accessible et révision connue.</text>
+<rect x="32" y="216.0" width="1458.6" height="114.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 114.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">2 · A5</text>
+<path d="M 142.0 216.0 v 114.0" stroke="#BDD5E4"/>
+<text x="156.0" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Préparer Docker et les</text>
+<text x="156.0" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">dépendances locales</text>
+<path d="M 490.6 216.0 v 114.0" stroke="#BDD5E4"/>
+<text x="504.6" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">PowerShell : docker info, docker compose</text>
+<text x="504.6" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">version, python -m pip install -r</text>
+<text x="504.6" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">requirements.txt</text>
+<path d="M 990.6 216.0 v 114.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Moteur disponible ; interpréteur local prêt</text>
+<text x="1004.6" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">pour les contrôles.</text>
+<rect x="32" y="330.0" width="1458.6" height="58.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">3 · A1</text>
+<path d="M 142.0 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="156.0" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Placer le CSV à la racine</text>
+<path d="M 490.6 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="504.6" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Fichier local healthcare_dataset.csv</text>
+<path d="M 990.6 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Source présente, sans l’ajouter à Git.</text>
+<rect x="32" y="388.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">4 · A1</text>
+<path d="M 142.0 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Valider la source seule</text>
+<path d="M 490.6 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">verifier_csv dans migration.py ; commande de</text>
+<text x="504.6" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">validation</text>
+<path d="M 990.6 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">15 colonnes et 55 500 lignes valides pour le</text>
+<text x="1004.6" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">fichier étudié.</text>
+<rect x="32" y="474.0" width="1458.6" height="86.0" fill="#DCECF7"/>
+<path d="M 32 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">5 ·</text>
+<text x="46" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A4/A5</text>
+<path d="M 142.0 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Initialiser et démarrer</text>
+<text x="156.0" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">MongoDB</text>
+<path d="M 490.6 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">PowerShell : .\demarrer.ps1 ; 01-users.js</text>
+<text x="504.6" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">sur volume vide</text>
+<path d="M 990.6 474.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comptes créés à la première initialisation ;</text>
+<text x="1004.6" y="526.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">état healthy.</text>
+<rect x="32" y="560.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">6 · A2</text>
+<path d="M 142.0 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Charger les séjours</text>
+<path d="M 490.6 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">migration.py, exécuté par le même lanceur</text>
+<path d="M 990.6 560.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="584.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">55 500 documents ; lots de 1 000 puis</text>
+<text x="1004.6" y="612.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">dernier lot de 500.</text>
+<rect x="32" y="646.0" width="1458.6" height="86.0" fill="#DCECF7"/>
+<path d="M 32 646.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">7 · A3</text>
+<path d="M 142.0 646.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparer et contrôler les</text>
+<text x="156.0" y="698.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">types</text>
+<path d="M 490.6 646.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">python verification_migration.py</text>
+<path d="M 990.6 646.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="670.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">0 absent ou différent ; cinq champs BSON</text>
+<text x="1004.6" y="698.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">conformes.</text>
+<rect x="32" y="732.0" width="1458.6" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 732.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="756.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">8 · A4</text>
+<path d="M 142.0 732.0 v 58.0" stroke="#BDD5E4"/>
+<text x="156.0" y="756.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Tester les droits</text>
+<path d="M 490.6 732.0 v 58.0" stroke="#BDD5E4"/>
+<text x="504.6" y="756.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Shell MongoDB connecté en lecture_app</text>
+<path d="M 990.6 732.0 v 58.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="756.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Lecture autorisée ; écriture refusée.</text>
+<rect x="32" y="790.0" width="1458.6" height="114.0" fill="#DCECF7"/>
+<path d="M 32 790.0 v 114.0" stroke="#BDD5E4"/>
+<text x="46" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">9 · A6</text>
+<path d="M 142.0 790.0 v 114.0" stroke="#BDD5E4"/>
+<text x="156.0" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Profiler et pratiquer le CRUD</text>
+<path d="M 490.6 790.0 v 114.0" stroke="#BDD5E4"/>
+<text x="504.6" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">python exercices_crud.py</text>
+<path d="M 990.6 790.0 v 114.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="814.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comptages qualité et création, lecture,</text>
+<text x="1004.6" y="842.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">modification, suppression d’un document de</text>
+<text x="1004.6" y="870.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">test.</text>
+<rect x="32" y="904.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 904.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="928.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">10 · A6</text>
+<path d="M 142.0 904.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="928.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Examiner l’index</text>
+<path d="M 490.6 904.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="928.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">getIndexes et explain dans mongosh</text>
+<path d="M 990.6 904.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="928.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">idx_name sur Name ; statistiques de la</text>
+<text x="1004.6" y="956.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">recherche testée.</text>
+<rect x="32" y="990.0" width="1458.6" height="86.0" fill="#CCEDE2"/>
+<path d="M 32 990.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1014.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">11 ·</text>
+<text x="46" y="1042.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">A2/A5</text>
+<path d="M 142.0 990.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1014.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">Rejouer le même CSV</text>
+<path d="M 490.6 990.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1014.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">PowerShell : .\demarrer.ps1, puis contrôle</text>
+<text x="504.6" y="1042.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">complet</text>
+<path d="M 990.6 990.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1014.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">Total stable et contenu conforme pour la</text>
+<text x="1004.6" y="1042.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#15364F">source inchangée.</text>
+<rect x="32" y="1076.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 1076.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1100.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">12 · A5</text>
+<path d="M 142.0 1076.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1100.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Vérifier la persistance</text>
+<path d="M 490.6 1076.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1100.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Recréation du conteneur en conservant son</text>
+<text x="504.6" y="1128.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">volume</text>
+<path d="M 990.6 1076.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1100.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Documents présents avant toute nouvelle</text>
+<text x="1004.6" y="1128.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">migration.</text>
+<rect x="32" y="1162.0" width="1458.6" height="86.0" fill="#DCECF7"/>
+<path d="M 32 1162.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1186.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">13 · A6</text>
+<path d="M 142.0 1162.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1186.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Exporter</text>
+<path d="M 490.6 1162.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1186.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">python export_mongodb.py</text>
+<path d="M 990.6 1162.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1186.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">exports/sejours.jsonl ; 55 500 documents</text>
+<text x="1004.6" y="1214.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">dans l’essai consigné.</text>
+<rect x="32" y="1248.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 1248.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1272.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">14 · A6</text>
+<path d="M 142.0 1248.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1272.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Réimporter</text>
+<path d="M 490.6 1248.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1272.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">python reimport_mongodb.py</text>
+<path d="M 990.6 1248.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1272.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Nouvelle collection</text>
+<text x="1004.6" y="1300.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">sejours_reimport_test_&lt;horodatage&gt;.</text>
+<rect x="32" y="1334.0" width="1458.6" height="86.0" fill="#DCECF7"/>
+<path d="M 32 1334.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1358.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">15 ·</text>
+<text x="46" y="1386.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A3/A6</text>
+<path d="M 142.0 1334.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1358.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparer le réimport</text>
+<path d="M 490.6 1334.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1358.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">python verification_reimport.py</text>
+<path d="M 990.6 1334.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1358.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">0 écart et effectifs identiques.</text>
+<rect x="32" y="1420.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 1420.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1444.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">16 ·</text>
+<text x="46" y="1472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A4/A5</text>
+<path d="M 142.0 1420.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1444.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Tester un volume neuf isolé</text>
+<path d="M 490.6 1420.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1444.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">compose.init-test.yml, port 27020</text>
+<path d="M 990.6 1420.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1444.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Création automatique des comptes et</text>
+<text x="1004.6" y="1472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">migration contrôlée.</text>
+<rect x="32" y="1506.0" width="1458.6" height="86.0" fill="#DCECF7"/>
+<path d="M 32 1506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">17 ·</text>
+<text x="46" y="1558.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A1/A3</text>
+<path d="M 142.0 1506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Vérifier les refus attendus</text>
+<path d="M 490.6 1506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">CSV temporaire avec Age vide ; attente BSON</text>
+<text x="504.6" y="1558.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">incorrecte dans une copie en mémoire</text>
+<path d="M 990.6 1506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Erreurs bloquantes documentées dans les</text>
+<text x="1004.6" y="1558.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">tests négatifs.</text>
+<rect x="32" y="1592.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 1592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">18 · A7</text>
+<path d="M 142.0 1592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Enregistrer le travail</text>
+<path d="M 490.6 1592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">git diff --check, revue des fichiers, commit</text>
+<text x="504.6" y="1644.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">et push</text>
+<path d="M 990.6 1592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Code et documentation versionnés ; données</text>
+<text x="1004.6" y="1644.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">et secrets exclus.</text>
+<rect x="32" y="1678.0" width="1458.6" height="86.0" fill="#DCECF7"/>
+<path d="M 32 1678.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1702.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">19 ·</text>
+<text x="46" y="1730.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Étude</text>
+<path d="M 142.0 1678.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1702.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparer les options AWS</text>
+<path d="M 490.6 1678.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1702.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Recherche documentaire et échanges avec le</text>
+<text x="504.6" y="1730.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">mentor</text>
+<path d="M 990.6 1678.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1702.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Utilité, limites et critères de coût</text>
+<text x="1004.6" y="1730.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">explicités ; aucun déploiement annoncé.</text>
+<rect x="32" y="1764.0" width="1458.6" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 1764.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="1788.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">20 · A7</text>
+<path d="M 142.0 1764.0 v 86.0" stroke="#BDD5E4"/>
+<text x="156.0" y="1788.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Préparer la remise et l’oral</text>
+<path d="M 490.6 1764.0 v 86.0" stroke="#BDD5E4"/>
+<text x="504.6" y="1788.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">README, lien GitHub, Compose, présentation</text>
+<text x="504.6" y="1816.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">et autoévaluation</text>
+<path d="M 990.6 1764.0 v 86.0" stroke="#BDD5E4"/>
+<text x="1004.6" y="1788.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Fichiers cohérents, accès évaluateur et</text>
+<text x="1004.6" y="1816.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">démonstration répétée.</text>
+</svg>

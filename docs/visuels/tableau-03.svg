@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="866" viewBox="0 0 1100 866.0" role="img">
+<title>1.2 Périmètre, acteurs et livrables</title>
+<rect width="1100" height="866.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="866.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">1.2 Périmètre, acteurs et livrables</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Élément</text>
+<path d="M 318.25329280648435 100 v 58.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Définition</text>
+<rect x="32" y="158.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Demandeur et relecteur</text>
+<path d="M 318.25329280648435 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Boris, chef de projet DataSoluTech, avant présentation au client.</text>
+<rect x="32" y="216.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Réalisation</text>
+<path d="M 318.25329280648435 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">NEJJAM Wahid, dans le rôle de stagiaire Data Engineer.</text>
+<rect x="32" y="274.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Utilisateurs</text>
+<path d="M 318.25329280648435 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Équipe data et opérateurs autorisés, avec des droits distincts.</text>
+<rect x="32" y="332.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 332.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Entrée</text>
+<path d="M 318.25329280648435 332.0 v 86.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">healthcare_dataset.csv, fourni séparément : 15 colonnes, 55 500</text>
+<text x="332.25329280648435" y="384.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">lignes dans le fichier étudié.</text>
+<rect x="32" y="418.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 418.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="442.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Sortie principale</text>
+<path d="M 318.25329280648435 418.0 v 86.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="442.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Documents typés dans migration_nosql.sejours, contrôles et</text>
+<text x="332.25329280648435" y="470.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">procédures d’exploitation.</text>
+<rect x="32" y="504.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 504.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="528.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Grain</text>
+<path d="M 318.25329280648435 504.0 v 86.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="528.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Un document par ligne de séjour, avec les 15 champs source et _id.</text>
+<text x="332.25329280648435" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Le nom ne définit pas un patient unique.</text>
+<rect x="32" y="590.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Réalisation locale</text>
+<path d="M 318.25329280648435 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Validation, migration, comparaison, rôles, Docker, CRUD, index,</text>
+<text x="332.25329280648435" y="642.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">export et réimport de test.</text>
+<rect x="32" y="676.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 676.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Étude documentaire</text>
+<path d="M 318.25329280648435 676.0 v 58.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparaison des options AWS, sans déploiement réalisé.</text>
+<rect x="32" y="734.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 734.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="758.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Travaux complémentaires</text>
+<path d="M 318.25329280648435 734.0 v 86.0" stroke="#BDD5E4"/>
+<text x="332.25329280648435" y="758.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">TLS, sauvegarde indépendante, reprise après incident et tests de</text>
+<text x="332.25329280648435" y="786.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">charge.</text>
+</svg>

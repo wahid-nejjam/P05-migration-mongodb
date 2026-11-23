@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="724" viewBox="0 0 1100 724.0" role="img">
+<title>2.5 FAST général : du besoin aux moyens</title>
+<rect width="1100" height="724.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="724.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">2.5 FAST général : du besoin aux moyens</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Besoin</text>
+<path d="M 167.6020942408377 100 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Fonction technique</text>
+<path d="M 495.01951451689666 100 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Moyens principaux</text>
+<rect x="32" y="158.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP1</text>
+<path d="M 167.6020942408377 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A1 · Préparer et valider</text>
+<path d="M 495.01951451689666 158.0 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">CSV et contrôles Python.</text>
+<rect x="32" y="216.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP1</text>
+<path d="M 167.6020942408377 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A2 · Convertir et migrer</text>
+<path d="M 495.01951451689666 216.0 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="240.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Types BSON, identifiant de ligne et upsert.</text>
+<rect x="32" y="274.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP1</text>
+<path d="M 167.6020942408377 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A3 · Prouver la fidélité</text>
+<path d="M 495.01951451689666 274.0 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="298.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparaison intégrale et contrôle $type.</text>
+<rect x="32" y="332.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 167.6020942408377 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A4 · Maîtriser les accès</text>
+<path d="M 495.01951451689666 332.0 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="356.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comptes, rôles et essais d’autorisation.</text>
+<rect x="32" y="390.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 167.6020942408377 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A5 · Reproduire et conserver</text>
+<path d="M 495.01951451689666 390.0 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="414.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Compose, PowerShell et volume persistant.</text>
+<rect x="32" y="448.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 448.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 167.6020942408377 448.0 v 58.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A6 · Exploiter et restituer</text>
+<path d="M 495.01951451689666 448.0 v 58.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="472.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">CRUD, index et Extended JSON.</text>
+<rect x="32" y="506.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2</text>
+<path d="M 167.6020942408377 506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A7 · Documenter et</text>
+<text x="181.6020942408377" y="558.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">transmettre</text>
+<path d="M 495.01951451689666 506.0 v 86.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="530.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">README, Git et dépôt GitHub.</text>
+<rect x="32" y="592.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Transversa</text>
+<text x="46" y="644.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">l</text>
+<path d="M 167.6020942408377 592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="181.6020942408377" y="616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A8 · Diagnostiquer les</text>
+<text x="181.6020942408377" y="644.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">incidents</text>
+<path d="M 495.01951451689666 592.0 v 86.0" stroke="#BDD5E4"/>
+<text x="509.01951451689666" y="616.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Interpréteurs, syntaxe, ports, ressources et</text>
+<text x="509.01951451689666" y="644.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">connexions.</text>
+</svg>

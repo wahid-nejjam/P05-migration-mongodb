@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="808" viewBox="0 0 1100 808.0" role="img">
+<title>Traçabilité des fonctions</title>
+<rect width="1100" height="808.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="808.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">Traçabilité des fonctions</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Besoin / contrainte</text>
+<path d="M 319.1371326803206 100 v 58.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Tâches</text>
+<path d="M 491.41941228851294 100 v 58.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Preuve associée</text>
+<rect x="32" y="158.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP1 · Fidélité de la</text>
+<text x="46" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">migration</text>
+<path d="M 319.1371326803206 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A1, A2, A3</text>
+<path d="M 491.41941228851294 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Validation CSV, comptage et comparaison complète.</text>
+<rect x="32" y="244.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FP2 · Exploitation</text>
+<path d="M 319.1371326803206 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A4, A5, A6,</text>
+<text x="333.1371326803206" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A7</text>
+<path d="M 491.41941228851294 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Accès, exécution, CRUD, index, export et</text>
+<text x="505.41941228851294" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">documentation.</text>
+<rect x="32" y="330.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC1 · Qualité</text>
+<path d="M 319.1371326803206 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A1, A3</text>
+<path d="M 491.41941228851294 330.0 v 58.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Refus de source invalide et contrôles BSON.</text>
+<rect x="32" y="388.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC2 · Accès</text>
+<path d="M 319.1371326803206 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A4, A7</text>
+<path d="M 491.41941228851294 388.0 v 86.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="412.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Rôles, tests d’autorisation et exclusion des</text>
+<text x="505.41941228851294" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">secrets.</text>
+<rect x="32" y="474.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC3 · Portabilité</text>
+<path d="M 319.1371326803206 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A5</text>
+<path d="M 491.41941228851294 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Images, réseau, montages et volume.</text>
+<rect x="32" y="532.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC4 · Reproductibilité</text>
+<path d="M 319.1371326803206 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A2, A5, A7</text>
+<path d="M 491.41941228851294 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Upsert, lanceur et versionnement.</text>
+<rect x="32" y="590.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">FC5 · Cloud</text>
+<path d="M 319.1371326803206 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Étude</text>
+<text x="333.1371326803206" y="642.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">documentaire</text>
+<path d="M 491.41941228851294 590.0 v 86.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparaison des options ; aucun déploiement local</text>
+<text x="505.41941228851294" y="642.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">transformé en preuve cloud.</text>
+<rect x="32" y="676.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 676.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">A8 · Diagnostic</text>
+<path d="M 319.1371326803206 676.0 v 86.0" stroke="#BDD5E4"/>
+<text x="333.1371326803206" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Transversal</text>
+<path d="M 491.41941228851294 676.0 v 86.0" stroke="#BDD5E4"/>
+<text x="505.41941228851294" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Chemins, interpréteurs, ports, erreurs d’éditeur et</text>
+<text x="505.41941228851294" y="728.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">connexions à contrôler.</text>
+</svg>

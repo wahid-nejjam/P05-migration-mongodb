@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1040" viewBox="0 0 1100 1040.0" role="img">
+<title>4.3 Fichiers et responsabilités</title>
+<rect width="1100" height="1040.0" rx="20" fill="#EAF4FB"/>
+<rect x="0" y="0" width="10" height="1040.0" fill="#008E86"/>
+<text x="32" y="48" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#15364F">4.3 Fichiers et responsabilités</text>
+<text x="32" y="78" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526F83">PROJET 5 · NEJJAM Wahid</text>
+<rect x="32" y="100" width="1036" height="58.0" fill="#15364F"/>
+<path d="M 32 100 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Fichier</text>
+<path d="M 335.84452296819796 100 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="124.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EAF4FB">Responsabilité</text>
+<rect x="32" y="158.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">demarrer.ps1</text>
+<path d="M 335.84452296819796 158.0 v 86.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="182.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Demander les secrets, valider Compose, attendre MongoDB et lancer</text>
+<text x="349.84452296819796" y="210.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">la migration.</text>
+<rect x="32" y="244.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">migration.py</text>
+<path d="M 335.84452296819796 244.0 v 86.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="268.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Valider le CSV, convertir les valeurs, créer l’index, écrire par</text>
+<text x="349.84452296819796" y="296.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">lots et vérifier l’effectif.</text>
+<rect x="32" y="330.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">verification_migration.py</text>
+<path d="M 335.84452296819796 330.0 v 86.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="354.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparer toutes les lignes converties aux documents et contrôler</text>
+<text x="349.84452296819796" y="382.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">cinq types BSON.</text>
+<rect x="32" y="416.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 416.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">exercices_crud.py</text>
+<path d="M 335.84452296819796 416.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="440.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Analyser le CSV et manipuler un document dans sejours_test.</text>
+<rect x="32" y="474.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">export_mongodb.py</text>
+<path d="M 335.84452296819796 474.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="498.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Écrire les documents au format Extended JSON canonique.</text>
+<rect x="32" y="532.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">reimport_mongodb.py</text>
+<path d="M 335.84452296819796 532.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="556.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Charger l’export dans une collection de test horodatée.</text>
+<rect x="32" y="590.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 590.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">verification_reimport.py</text>
+<path d="M 335.84452296819796 590.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="614.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Comparer cette collection à sejours, par _id et effectifs.</text>
+<rect x="32" y="648.0" width="1036" height="86.0" fill="#CFE2EF"/>
+<path d="M 32 648.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="672.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">docker-compose.yml</text>
+<path d="M 335.84452296819796 648.0 v 86.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="672.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Décrire les deux services, le réseau, les secrets transmis et les</text>
+<text x="349.84452296819796" y="700.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">montages.</text>
+<rect x="32" y="734.0" width="1036" height="86.0" fill="#DCECF7"/>
+<path d="M 32 734.0 v 86.0" stroke="#BDD5E4"/>
+<text x="46" y="758.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">compose.init-test.yml</text>
+<path d="M 335.84452296819796 734.0 v 86.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="758.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Démarrer une instance MongoDB isolée pour les essais sur volume</text>
+<text x="349.84452296819796" y="786.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">neuf.</text>
+<rect x="32" y="820.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 820.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="844.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">mongo-init/01-users.js</text>
+<path d="M 335.84452296819796 820.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="844.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Créer les comptes applicatifs lors de la première initialisation.</text>
+<rect x="32" y="878.0" width="1036" height="58.0" fill="#DCECF7"/>
+<path d="M 32 878.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="902.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Dockerfile</text>
+<path d="M 335.84452296819796 878.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="902.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Construire l’image Python et y copier le script de migration.</text>
+<rect x="32" y="936.0" width="1036" height="58.0" fill="#CFE2EF"/>
+<path d="M 32 936.0 v 58.0" stroke="#BDD5E4"/>
+<text x="46" y="960.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">requirements.txt</text>
+<path d="M 335.84452296819796 936.0 v 58.0" stroke="#BDD5E4"/>
+<text x="349.84452296819796" y="960.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#15364F">Fixer les versions des dépendances Python.</text>
+</svg>
