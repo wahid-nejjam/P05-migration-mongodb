@@ -1245,7 +1245,7 @@ Adapter la branche si le travail est réalisé sur une branche dédiée. Ne pas 
 - [ ] Lien GitHub des scripts accessible à l’évaluateur.
 - [ ] README à jour et cohérent avec les scripts de la révision retenue.
 - [ ] Copie du fichier Compose pour la remise, avec ses fichiers associés disponibles dans le dépôt.
-- [ ] Présentation de 12 diapositives, sans annexes : contexte, livrables, choix, modèle, architecture, workflow, accès, démonstration, résultats, AWS, bilan et questions.
+- [ ] Présentation de 18 diapositives : contexte, livrables, bête à cornes, pieuvre, fonctions FP/FC, SADT, choix, modèle, architecture, workflow, accès, démonstration, résultats, AWS, bilan, planning/coûts, graphiques et questions.
 - [ ] Dossier ZIP et fichiers nommés selon les consignes OpenClassrooms.
 - [ ] Fiche officielle d’autoévaluation complétée et discutée avec le mentor.
 - [ ] Démonstration locale répétée ; présentation de 15 minutes visée, puis discussion et débrief.
@@ -1255,7 +1255,7 @@ Le README décrit le fonctionnement et les résultats du laboratoire. La prépar
 
 #### Navigation pendant la soutenance
 
-Le PowerPoint conserve les schémas d’architecture et de workflow nécessaires à l’oral. Le détail des analyses, le planning, le coût et les preuves restent dans ce README. Les 12 diapositives principales visent 15 minutes, dont 5 minutes de démonstration. Pendant les 10 minutes de discussion, ouvrir directement les rubriques du sommaire ou les scripts concernés. Les 5 dernières minutes sont réservées au débrief.
+Le PowerPoint conserve les schémas d’architecture et de workflow nécessaires à l’oral. Le détail des analyses, le planning, le coût et les preuves restent dans ce README. Les 18 diapositives visent 15 minutes, dont 5 minutes de démonstration. Pendant les 10 minutes de discussion, ouvrir directement les rubriques du sommaire ou les scripts concernés. Les 5 dernières minutes sont réservées au débrief.
 
 Les notes Speaker contiennent le discours et les commandes de démonstration. Le mode Présentateur et les animations doivent être essayés dans PowerPoint sur le poste de soutenance.
 
