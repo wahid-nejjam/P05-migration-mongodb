@@ -1127,6 +1127,27 @@ Les deux essais négatifs ne sont pas fournis comme scripts de test autonomes da
 <a id="resultats"></a>
 ### 5.1 Dashboard qualité et résultats
 
+
+#### Tableau de bord interactif P05
+
+[![Consulter le dashboard P05](https://img.shields.io/badge/Dashboard_P05-Consulter_les_indicateurs-087F8C?style=for-the-badge)](https://wahid-parcours-data-anime-2026.nejjamwahid.chatgpt.site/?projet=P05)
+
+Le lien ouvre le tableau de bord filtré sur **P05** : résultats techniques documentés, avancement et jalons. Le menu **« P01 à P05 · tâches, ressources, Gantt et réseau »** donne accès aux tâches, aux affectations, au Gantt, au réseau technique et au mentorat.
+
+| Jalon P05 | Date et état |
+| --- | --- |
+| Dépôt des livrables | **22 novembre 2026**, date communiquée par Wahid |
+| Point mentor de préparation | **23 novembre 2026**, rencontre confirmée |
+| Soutenance | **30 novembre 2026 à 11 h — heure de Paris**, à passer |
+| Travaux / validation | Travaux terminés à **100 % selon déclaration** ; validation pédagogique en attente |
+
+**Organisation du suivi :** rendez-vous avec Adrien Chambord chaque lundi depuis le **7 septembre 2026**, habituellement à **12 h**. Le prochain point est exceptionnellement prévu le **7 décembre 2026 à 10 h**, heure de Paris. La soutenance est planifiée au plus tôt la semaine suivant le point mentor de préparation après dépôt ; le projet suivant peut commencer dès le dépôt.
+
+**Portée du dashboard :** les charges et dates détaillées sont des estimations reconstituées ; les valeurs techniques reprennent les essais consignés des 20 et 21 novembre, sans nouvelle exécution automatique. Le chemin critique affiché est technique et calculé **par projet**, sans l’attente de soutenance ; ce n’est pas le chemin critique global de la formation. Les modifications de charge dans l’atelier sont des simulations conservées dans le navigateur et ne modifient ni les scripts, ni les résultats de migration, ni les indicateurs globaux.
+
+**Accès actuel : privé, avec connexion ChatGPT requise.** L’ouverture au jury ou aux professionnels et une adresse professionnelle sans mention de ChatGPT restent à préparer. Le dashboard statique ci-dessous et ses preuves restent consultables dans ce README, indépendamment de l’accès au site.
+
+
 [![Dashboard qualité : fidélité, typage BSON, complétude, doublons et montants négatifs](docs/visuels/dashboard-migration.webp)](docs/visuels/dashboard-migration.webp)
 
 **KPI qualité du fichier et du transfert :**
