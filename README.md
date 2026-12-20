@@ -1,6 +1,6 @@
 <div align="center">
 
-# Projet 5 · Migration CSV vers MongoDB
+# P05 · Migration CSV vers MongoDB
 
 ### Maintenez et documentez un système de stockage des données sécurisé et performant
 
@@ -33,6 +33,8 @@
 </details>
 
 > Résultats consignés lors des exécutions des **20 et 21 novembre 2026**. Les badges décrivent les technologies : ils ne représentent pas une exécution automatique de tests. Les commandes ci-dessous permettent de reproduire les opérations et de contrôler leurs nouveaux résultats.
+
+> **Confidentialité — portfolio Data Engineer :** ce dépôt contient les scripts, les schémas, les résultats agrégés et la documentation technique. Les données médicales sources, les exports contenant des séjours individuels, les sauvegardes et les secrets sont exclus. L'exécution et les tests doivent rester dans un environnement local autorisé ; le prototype n'est pas une solution médicale de production. Les visuels et résultats historiques décrivent la version de soutenance d'origine.
 
 **Déjà prêt à lancer ?** Depuis la racine du dépôt, après avoir suivi les [prérequis](#installation), exécuter dans PowerShell :
 
@@ -93,7 +95,7 @@ Ce cahier des charges reformule la mission et précise la recette du prototype. 
 
 </details>
 
-**Livrables exigés :** lien du dépôt GitHub des scripts, README détaillé, fichier `docker-compose.yml` et présentation. Le dépôt contient les fichiers nécessaires au fonctionnement de Compose. L’accès au dépôt privé doit être accordé à l’évaluateur.
+**Livrables exigés :** lien du dépôt GitHub des scripts, README détaillé, fichier `docker-compose.yml` et présentation. Le dépôt contient les fichiers nécessaires au fonctionnement de Compose. Lors de la remise du projet, le dépôt était privé et l’accès devait être accordé à l’évaluateur.
 
 ### 1.3 Exigences et recette
 
@@ -631,7 +633,7 @@ Le CSV est fourni séparément par la mission. Les exports et les fichiers de se
 #### Prérequis
 
 - Docker Desktop démarré avec les **conteneurs Linux** et Docker Compose disponible.
-- Git pour cloner le dépôt privé avec un compte autorisé, ou une archive du dépôt extraite localement.
+- Git pour cloner le dépôt (avec un compte autorisé s’il est privé), ou une archive du dépôt extraite localement.
 - Le fichier `healthcare_dataset.csv` fourni pour la mission.
 - Python local pour les scripts de vérification, de CRUD, d’export et de réimport. La migration conteneurisée utilise le Python de l’image.
 - Les fichiers [docker-compose.yml](docker-compose.yml), [Dockerfile](Dockerfile) et le dossier [mongo-init](mongo-init) conservés dans leur organisation d’origine.
@@ -641,7 +643,7 @@ Le CSV est fourni séparément par la mission. Les exports et les fichiers de se
 Dans **PowerShell** :
 
 ```powershell
-git clone https://github.com/wahid-nejjam/projet5-migration-mongodb.git
+git clone https://github.com/wahid-nejjam/P05-migration-mongodb.git
 cd projet5-migration-mongodb
 docker info
 docker compose version
@@ -1274,7 +1276,7 @@ git commit -m "Documentation du workflow et des executions du projet 5"
 git push origin main
 ```
 
-Adapter la branche si le travail est réalisé sur une branche dédiée. Ne pas ajouter le CSV, les exports ou des secrets. Le dépôt privé nécessite un accès autorisé pour l’évaluateur.
+Adapter la branche si le travail est réalisé sur une branche dédiée. Ne pas ajouter le CSV, les exports ou des secrets. Si le dépôt est privé, l’évaluateur doit disposer d’un accès autorisé.
 
 #### Livrables et soutenance
 
